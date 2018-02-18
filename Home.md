@@ -1,7 +1,7 @@
 # NeoChrono Corp: Tengai
 ![Team Logo](https://pbs.twimg.com/media/DWSMOAJWkAALaXN.jpg)
 
-
+_NeoChrono Corp's logo_
 ## Game Title
 ![Tengai Logo](http://www.emugifs.net/mame/tengaimame/tengaimamelogo.gif)             
 _Tengai Logo_
