@@ -22,6 +22,7 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 
 **_Q&A_**: Pol Recasens
 * GitHub: [PolRecasensSarra](https://github.com/PolRecasensSarra)
+![Group Image](https://scontent-mad1-1.cdninstagram.com/vp/d6680a83600b944d8208c46715fe580e/5B1F24E6/t51.2885-15/s320x320/e35/c0.135.1080.1080/27576654_1822880194403441_3632502387689652224_n.jpg)
 ## Index
 
 ## References
