@@ -1,4 +1,6 @@
 # NeoChrono Corp: Tengai
+![Team Logo](https://pbs.twimg.com/media/DWSMOAJWkAALaXN.jpg)
+
 
 ## Game Title
 ![Tengai Logo](http://www.emugifs.net/mame/tengaimame/tengaimamelogo.gif)             
@@ -32,5 +34,7 @@ Plot: Long time ago, started the story of the east. There, the culture of the na
 * **[UI](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/UI)**
 ## References
 https://en.wikipedia.org/wiki/Sengoku_Blade
+
 https://archive.org/stream/gamesTM027/GTM_027_eMag#page/n134/mode/1up
+
 https://web.archive.org/web/20070208160207/http://www.taito.co.jp:80/d3/cp/sengoku/part_01.html
