@@ -13,6 +13,14 @@
 
  1.3.[Game's plotline](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#games-plotline)
 ## Characters
+| Character  | Name | Information |
+| ------------- | ------------- | ------------- |
+| ![Koyori Miko](http://i39.tinypic.com/v5izpw.png) | Koyori/ Miko  | Kayori, as is known in the japanese version, or Miko (in the UE/US version) is a 17 year old maiden. She has a spirit called Basaro that helps in battle. She has got a very noticeable cleveage and very big breasts. She fights throwing _ofuda_ sells and with the help of Basaro she defeats the enemies. |
+| ![Junis](http://i41.tinypic.com/34j1uab.png) | Junis  |  Junis Hayate is a 21 years old ninja. She has a pet Lemur named after Socrates who shoots shurikens. She has blond hair and blue eyes. She launches kunais and her objective is to fine her lost sister. She is voiced by Hiroko Kasahara. |
+| ![Tengai](http://i44.tinypic.com/11jq6bd.png) | Tengai  | Tengai is a 50 years old Buddhist sacerdotist. He travels around the world to defeat the evil. Tengai throws magic rosaries and fights sideing an eagle. He's voiced by Daisuke Gori and later by Shozo Iizuka. |
+| ![Katana](http://i40.tinypic.com/zxwfpu.png) | Katana/ Hagane  | Hagane, as is known in the japanese version, or Katana (in the UE/US version) is a samurai robot. It was sealed by Kukutsu Hei in a samurai armour. To recover its body it has to defeat the evil forces. It has a lazor spears machine gun. It is voiced by Hochu Otsuka. |
+| ![Shoma](http://i42.tinypic.com/2076ntw.png) | Sho  | Content Cell  |
+
 ## Non playable characters
 ## Game's plotline
 ### Endings
