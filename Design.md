@@ -16,7 +16,12 @@
 ## Non playable characters
 ## Game's plotline
 ### Endings
+
+Depending on the way you take in the final stage you will have to face a different endings.
+We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route.
  **MIKO**
+"Break Through The Front Gate" Route".
+If you pick to follow the straight way you will face the main boss but if enter "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.
 
  ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png)
  ![MIKO E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
@@ -30,6 +35,8 @@
 
 **Ending 2**
 
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png)
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute3.png)
@@ -40,6 +47,7 @@
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
 
  **TENGAI**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![TENGAI E1](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
 ![TENGAI E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute2.png)
@@ -48,6 +56,7 @@
 ![TENGAI E5](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute5.png)
 
 **Ending 2**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
 ![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png) 
@@ -55,6 +64,7 @@
 ![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
 
 **JUNIS**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![JUNIS E1](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute1.png)
 ![JUNIS E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute2.png)
@@ -67,6 +77,7 @@
 ![JUNIS E9](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute9.png)
 
 **Ending 2**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
@@ -78,6 +89,7 @@
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
 
 **KATANA**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![KATANA E1](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
 ![KATANA E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
@@ -88,6 +100,7 @@
 ![KATANA E7](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute7.png)
 
 **Ending 2**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
@@ -97,6 +110,7 @@
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
 
 **SHO**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![SHO E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
 ![SHO E2](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
@@ -109,6 +123,7 @@
 ![SHO E9](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
 
 **Ending 2**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
@@ -116,6 +131,7 @@
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
 
 **AYIN**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![AYIN E1](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute1.png)
 ![AYIN E2](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute2.png)
@@ -128,6 +144,7 @@
 ![AYIN E9](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute9.png)
 
 **Ending 2**
+Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png) 
 ![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png) 
