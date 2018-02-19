@@ -47,6 +47,7 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
 
  **TENGAI**
+
 If you choose to go through **The Front Gate** route, Tengai would think that he had saved the country, but at the end an an explosion will destroy the entire region.
 
 ![TENGAI E1](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
@@ -56,6 +57,7 @@ If you choose to go through **The Front Gate** route, Tengai would think that he
 ![TENGAI E5](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute5.png)
 
 **Ending 2**
+
 If you choose to go through **The Secret Passage At The Bottom** route, Tengai will save the country.
 
 ![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
