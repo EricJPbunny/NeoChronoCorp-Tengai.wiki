@@ -15,22 +15,27 @@
 ## Characters
 | Character  | Name | Information |
 | ------------- | ------------- | ------------- |
-| ![Koyori Miko](http://i39.tinypic.com/v5izpw.png) | Koyori/ Miko  | Kayori, as is known in the japanese version, or Miko (in the UE/US version) is a 17 year old maiden. She has a spirit called Basaro that helps in battle. She has got a very noticeable cleveage and very big breasts. She fights throwing _ofuda_ sells and with the help of Basaro she defeats the enemies. |
-| ![Junis](http://i41.tinypic.com/34j1uab.png) | Junis  |  Junis Hayate is a 21 years old ninja. She has a pet Lemur named after Socrates who shoots shurikens. She has blond hair and blue eyes. She launches kunais and her objective is to fine her lost sister. She is voiced by Hiroko Kasahara. |
+| ![Koyori Miko](http://i39.tinypic.com/v5izpw.png) | Koyori/ Miko  | Kayori, as is known in the Japanese version, or Miko (in the UE/US version) is a 17 year old maiden. She has a spirit called Basaro that helps in battle. She has got a very noticeable cleaveage and very big breasts. She fights throwing _ofuda_ sells and with the help of Basaro she defeats the enemies. |
+| ![Junis](http://i41.tinypic.com/34j1uab.png) | Junis  |  Junis Hayate is a 12 year old ninja. She has a pet Lemur named after Socrates, who shoots shurikens. She has blond hair and blue eyes. She launches kunais and her objective is to find her lost sister. She is voiced by Hiroko Kasahara. |
 | ![Tengai](http://i44.tinypic.com/11jq6bd.png) | Tengai  | Tengai is a 50 years old Buddhist sacerdotist. He travels around the world to defeat the evil. Tengai throws magic rosaries and fights sideing an eagle. He's voiced by Daisuke Gori and later by Shozo Iizuka. |
-| ![Katana](http://i40.tinypic.com/zxwfpu.png) | Katana/ Hagane  | Hagane, as is known in the japanese version, or Katana (in the UE/US version) is a samurai robot. It was sealed by Kukutsu Hei in a samurai armour. To recover its body it has to defeat the evil forces. It has a lazor spears machine gun. It is voiced by Hochu Otsuka. |
-| ![Shoma](http://i42.tinypic.com/2076ntw.png) | Sho  | Content Cell  |
+| ![Katana](http://i40.tinypic.com/zxwfpu.png) | Katana/ Hagane  | Hagane, as is known in the Japanese version, or Katana (in the UE/US version) is a samurai robot. It was sealed by Kukutsu Hei in a samurai armour. To recover its body it has to defeat the evil forces. It has a laser spears machine gun. It is voiced by Hochu Otsuka. |
+| ![Sho](http://i42.tinypic.com/2076ntw.png) | Shomaru/ Sho  | Shomaru (or Sho in the Japanese version) is a young Samurai whose willing is to save the princess who is in love with and defeat his father. He throws some kind of knives or blades. He is voiced by Takehito Koyasu. |
+| ![Ayin](https://static.giantbomb.com/uploads/original/8/86598/1316149-ayin.jpg) | Ayin | Ayin is a samurai. The main plot of this character is to find the location of his sister Asuka. He can be unlocked by moving the cursor to the random selection box an input this code: UP x3, DOWN x3 and UP x7. The weapons he uses is a bow and infinite arrows or a katana. He's voiced by Hisao Egawa and later by Norio Wakamoto. |
+| ![Marion](https://vignette.wikia.nocookie.net/psikyo/images/5/56/Marion.png/revision/latest/scale-to-width-down/280?cb=20160528154758) | Marion | Marion is a 13 years old Englishwoman witch. She flies on a broom and she's accompanied by his bunny partner, Pomme-Pomme, which suffers physical and verbal abuse. To unlock Marion you have to win the game with all the characters (including Ayin) in a one-player mode without switching characters during each game. Then, you go to the random select symbol and press UP. Marion will be unlocked. To switch to Ayin press UP twice.|
 
 ## Non playable characters
+| Character  | Name | Information |
+| ------------- | ------------- | ------------- |
+| ![Ash](https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045) | Ash | Ash is a 28 year old German inventor. He flies thanks a Jetpack. He appears in all the team endings with Marion, where we can see he is a pedophile. He is voiced by Ryōtarō Okiayu. |
 ## Game's plotline
 ### Endings
-//*Depending on the way you take in the final stage you will have to face a different endings.
+//*Depending on the way you take in the final stage you will have to face a different ending.
 We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route.
  
 **MIKO**
 
 "Break Through The Front Gate" Route".
-If you pick to follow the straight route with Miko you will face the main boss but if enter "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
+If you pick to follow the straight route with Miko you will face the main boss, but if entered "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
 
  ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png)
  ![MIKO E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
@@ -87,7 +92,7 @@ In the second ending with Miko you will defeat the monster being an alternative 
 
 **Ending 2**
 
-If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and looses the opportunity to tell her that she is her sister. 
+If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and loses the opportunity to tell her that she is her sister. 
 
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
@@ -101,7 +106,7 @@ If you choose to enter The Secret Passage At The Bottom in the final stage with 
 **KATANA**
 
 Break Through The Front Gate" Route.
-With Katana following the main route, after defeating the boss she will proclaim her real body but she will be told it was lost a long time ago, leaving an open final not knowing if Katana is dead after the castle explosion or if she is alive. 
+With Katana following the main route, after defeating the boss, she will proclaim her real body, but she will be told it was lost a long time ago, leaving an open final not knowing if Katana is dead after the castle explosion or if she is alive. 
 
 ![KATANA E1](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
 ![KATANA E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
@@ -113,7 +118,7 @@ With Katana following the main route, after defeating the boss she will proclaim
 
 **Ending 2**
 "Enter The Secret Passage At The Bottom" Route.
-If you take the alternative route katana will find her real body and she will be once again hagane.
+If you take the alternative route Katana will find her real body and she will be once again Hagane.
 
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
@@ -124,7 +129,7 @@ If you take the alternative route katana will find her real body and she will be
 
 **SHO**
 Break Through The Front Gate" Route.
-In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Shoma and his father are alive or not.*//
+In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
 
 
 Depending on the way you take in the final stage you will have to face a different endings.
@@ -470,5 +475,21 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 # Analysis of each level
 # Gameplay
 # Controls
- 
+
+# References
+* [Sengoku Japanese Page](https://web.archive.org/web/20070208160114/http://www.taito.co.jp:80/d3/cp/sengoku/part_02.html)
+
+* [Sengoku Forum Post](https://shmups.system11.org/viewtopic.php?t=40721)
+
+* [Sengoku Ace Characters](http://tvtropes.org/pmwiki/pmwiki.php/Characters/SengokuAce)
+
+* [Marion Description](http://psikyo.wikia.com/wiki/Marion)
+
+* [Ash Description](http://psikyo.wikia.com/wiki/Ash)
+
+* [Psikyo Wiki](http://psikyo.wikia.com/wiki/Psikyo_Wikia)
+
+* [Unlock Marion](http://www.ign.com/wikis/saturn-cheats/Sengoku_Blade_--_Sengoku_Ace_Epidode_II_Cheats)
+
+* [Endings](http://www.vgmuseum.com/end/arcade/c/te.htm)
 
