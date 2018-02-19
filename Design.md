@@ -16,6 +16,12 @@
 ## Non playable characters
 ## Game's plotline
 ### Endings
+ []()
+[]()
+[]()
+[]()
+[]()
+JUNIS
 # Analysis of each level
 # Gameplay
 # Controls
