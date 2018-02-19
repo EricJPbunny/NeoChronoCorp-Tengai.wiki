@@ -200,7 +200,6 @@
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis1.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis2.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis3.png)
-![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis4.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis5.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis6.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis7.png)
@@ -213,6 +212,7 @@
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis14.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis15.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis16.png)
+![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
 **Katana|Sho**
 
