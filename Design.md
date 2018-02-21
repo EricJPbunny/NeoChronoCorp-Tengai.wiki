@@ -26,7 +26,7 @@
 ## Non playable characters
 | Character  | Name | Information |
 | ------------- | ------------- | ------------- |
-| ![Ash](https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045) | Ash | Ash is a 28 year old German inventor. He flies thanks a Jetpack. He appears in all the team endings with Marion, where we can see he is a pedophile. He is voiced by Ryōtarō Okiayu. |
+| ![Ash](https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045) | Ash | Ash is a 28 year old German inventor. He flies thanks to a Jetpack. He appears in all the team endings with Marion, where we can observe that he's a pedophile. He is voiced by Ryōtarō Okiayu. |
 ## Game's plotline
 ### Endings
 //*Depending on the way you take in the final stage you will have to face a different ending.
