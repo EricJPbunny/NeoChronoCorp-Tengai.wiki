@@ -136,6 +136,16 @@ If you take the alternative route Katana will find her real body and she will be
 "Break Through The Front Gate" Route.
 In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
 
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute1.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute2.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute3.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute4.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute5.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute6.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute7.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute8.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute9.png)
+
 **Ending 2**
 
 "Enter The Secret Passage At The Bottom" Route. 
