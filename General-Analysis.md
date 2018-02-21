@@ -1,10 +1,23 @@
 # Genre
-Tengai is a horizontal side-scrolling shoot'em up game released in Japan the year 1996 by Psikyo. In the shoot'em up genre the player controls a character that has to defeat the enemies by shooting at them and defend itself through all the scenario. In the horizontal side-scrolling, the player controls the charcater's movement in four directions, but the its motion it is determined by the speed of the screen scrolling. Commonly, when you defeat an enemy, you have the chance of collecting power-ups, which improves character's defense or strength. 
+Tengai is a **horizontal side-scrolling shoot'em up** game released in Japan the year 1996 by Psikyo. In the shoot'em up genre the player controls a character that has to defeat the enemies by shooting at them and defend itself through all the scenario. In the horizontal side-scrolling, the player controls the charcater's movement in four directions, but the its motion it is determined by the speed of the screen scrolling. Commonly, when you defeat an enemy, you have the chance of collecting power-ups, which improves character's defense or strength. The game also pertains to the Bullet Hell genre, a shoot'em up subgenre where the screen is fulled with bullets.  
 
-The beginning of the shoot'em up genre goes back to Spacewar!
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" width="420">
+<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" width="420">
+
+_Katana & Sho Gameplay_
+
+The beginning of the shoot'em up genre goes back to **Spacewar!** It was a 2D game with realistic physics enviroment which inspired future games. **Space Invaders** (1978) , by Taito, made arcade games spikes in popularity and it is considered the start of the shoot'em up genre despite having previous titles of the genre. **Gunbird** (1994), devoloped by Psikyo too, was another shoot'em up game. Both Tengai and Gunbird are set in the same fictional universe.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Spacewar-on-java.jpg" width="225">
+<img src="https://betanews.com/wp-content/uploads/2015/11/space-invaders.jpg" width="257">
+<img src="https://camo.githubusercontent.com/958d6367920ccb0ba03aa69446b7b1151faf99b6/687474703a2f2f312e62702e626c6f6773706f742e636f6d2f5f31645f64527256637442452f5451776b795061356171492f414141414141414143706b2f586b3046415262565873512f73313630302f67756e626972645f322e706e67" width="200">
+
+_Spacewar!, Space Invaders & Gunbird Screenshoots_
 # Technical Profile
 # History of the game
 
-#References
+# References
 * [Scrolling Shoot'em up Genre](http://www.mobygames.com/game-group/genre-scrolling-shoot-em-up)
 * [Game Genre's: Shmups](https://classes.soe.ucsc.edu/cmps080k/Winter07/lectures/shmups.pdf)
+* [Space Invaders](https://www.giantbomb.com/space-invaders/3030-5099/)
+* [Gunbird](https://www.arcade-museum.com/game_detail.php?game_id=8044)
