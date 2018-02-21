@@ -38,119 +38,18 @@ We separate the two ways of ending the game with each character by a factor of t
 If you pick to follow the straight route with Miko you will face the main boss, but if entered "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
 
  ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png)
- ![MIKO E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
- ![MIKO E3](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
- ![MIKO E4](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png)
- ![MIKO E5](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png)
- ![MIKO E6](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
- ![MIKO E7](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute7.png)
- ![MIKO E8](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute9.png)
- ![MIKO E9](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute10.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute7.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute9.png)
+ ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute10.png)
 
 **Miko ending 2** 
 
 In the second ending with Miko you will defeat the monster being an alternative final boss and in the scene after you defeat him she will decide a gift for saving princess Futsu. The result of this decision ends with Miko choosing princess Futsu as her gift and Futsu accepting.
-
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute3.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute4.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute5.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute6.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute7.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
-
- **TENGAI**
-
-
-![TENGAI E1](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
-![TENGAI E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute2.png)
-![TENGAI E3](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute3.png)
-![TENGAI E4](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute4.png)
-![TENGAI E5](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute5.png)
-
-**Ending 2**
-
-
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png) 
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png) 
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
-
-**JUNIS**
-
-
-![JUNIS E1](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute1.png)
-![JUNIS E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute2.png)
-![JUNIS E3](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute3.png)
-![JUNIS E4](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute4.png)
-![JUNIS E5](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute5.png)
-![JUNIS E6](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute6.png)
-![JUNIS E7](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute7.png)
-![JUNIS E8](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute8.png)
-![JUNIS E9](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute9.png)
-
-**Ending 2**
-
-If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and loses the opportunity to tell her that she is her sister. 
-
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute5.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute6.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute7.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute8.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
-
-**KATANA**
-
-Break Through The Front Gate" Route.
-With Katana following the main route, after defeating the boss, she will proclaim her real body, but she will be told it was lost a long time ago, leaving an open final not knowing if Katana is dead after the castle explosion or if she is alive. 
-
-![KATANA E1](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
-![KATANA E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
-![KATANA E3](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute3.png)
-![KATANA E4](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute4.png)
-![KATANA E5](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute5.png)
-![KATANA E6](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute6.png)
-![KATANA E7](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute7.png)
-
-**Ending 2**
-"Enter The Secret Passage At The Bottom" Route.
-If you take the alternative route Katana will find her real body and she will be once again Hagane.
-
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom3.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom4.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
-
-**SHO**
-Break Through The Front Gate" Route.
-In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
-
-
-Depending on the way you take in the final stage you will have to face a different endings.
-We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route.
- **MIKO**
-"Break Through The Front Gate" Route".
-If you pick to follow the straight way you will face the main boss but if enter "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.
-
- ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png)
- ![MIKO E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
- ![MIKO E3](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute3.png)
- ![MIKO E4](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute4.png)
- ![MIKO E5](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute5.png)
- ![MIKO E6](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute6.png)
- ![MIKO E7](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute7.png)
- ![MIKO E8](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute9.png)
- ![MIKO E9](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute10.png)
-
-**Ending 2**
-
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
 ![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png)
@@ -195,7 +94,8 @@ If you choose to go through **The Front Gate** route, the King will think that J
 ![JUNIS E9](http://www.vgmuseum.com/end/arcade/c/tengjunis-toproute9.png)
 
 **Ending 2**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and loses the opportunity to tell her that she is her sister. 
 
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
@@ -207,7 +107,9 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
 
 **KATANA**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+Break Through The Front Gate" Route.
+With Katana following the main route, after defeating the boss, she will proclaim her real body, but she will be told it was lost a long time ago, leaving an open final not knowing if Katana is dead after the castle explosion or if she is alive. 
 
 ![KATANA E1](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute1.png)
 ![KATANA E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute2.png)
@@ -218,7 +120,9 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![KATANA E7](http://www.vgmuseum.com/end/arcade/c/tengkatana-toproute7.png)
 
 **Ending 2**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+"Enter The Secret Passage At The Bottom" Route.
+If you take the alternative route Katana will find her real body and she will be once again Hagane.
 
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
@@ -228,20 +132,14 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
 
 **SHO**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
 
-![SHO E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
-![SHO E2](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
-![SHO E3](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute3.png)
-![SHO E4](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute4.png)
-![SHO E5](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute5.png)
-![SHO E6](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute6.png)
-![SHO E7](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
-![SHO E8](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
-![SHO E9](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
+"Break Through The Front Gate" Route.
+In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
 
 **Ending 2**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+"Enter The Secret Passage At The Bottom" Route. 
+Sho will get his revenge in this ending by killing his father and letting his mother rest in peace.
 
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
@@ -249,7 +147,8 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
 
 **AYIN**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+In the main route Ayin will be searching for his sister like in the first edition of the saga, and yet again he will find out that she was home safe, his sister will punish him burning him in the stake.  
 
 ![AYIN E1](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute1.png)
 ![AYIN E2](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute2.png)
@@ -262,7 +161,8 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![AYIN E9](http://www.vgmuseum.com/end/arcade/c/tengayin-toproute9.png)
 
 **Ending 2**
-Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom" Route 
+
+If you enter the secret passage at the bottom, the ending will be slightly different but the main plot for Ayin is to find her sister not knowing she is back home, in this ending he will go to outer space trying to fins her and his journey will never end.
 
 ![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png) 
 ![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png) 
@@ -273,6 +173,8 @@ Break Through The Front Gate" Route - | "Enter The Secret Passage At The Bottom"
 ![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
 
 **Bad Ending**
+
+Upon losing, all characters will have the same bad ending where the world will have to face the cruelty of the beast and all the creatures will be burnt.
 
 ![Bad Ending](http://www.vgmuseum.com/end/arcade/c/tengaibad-1.png)
 ![Bad Ending](http://www.vgmuseum.com/end/arcade/c/tengaibad-2.png)
