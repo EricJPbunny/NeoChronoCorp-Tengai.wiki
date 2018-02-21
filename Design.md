@@ -136,15 +136,15 @@ If you take the alternative route Katana will find her real body and she will be
 "Break Through The Front Gate" Route.
 In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
 
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute1.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute2.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute3.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute4.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute5.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute6.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute7.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute8.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toptomroute9.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute3.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute4.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute5.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute6.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
+![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
 
 **Ending 2**
 
@@ -193,7 +193,11 @@ Upon losing, all characters will have the same bad ending where the world will h
 
 **Team play endings**
 
+Depending on the combination of the characters you choose in the teamplay mode there will be different endings.
+
 **Miko|Ayin**
+
+In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send him to space to obtain alone the reward. But when she personates Ayin she will find out a maiden has already taken al the reward. And while Ayin is in outer space whining about himself being a complete fool.
 
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin1.png)
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin2.png)
