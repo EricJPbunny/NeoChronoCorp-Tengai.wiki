@@ -1,8 +1,8 @@
 # Genre
 Tengai is a **horizontal side-scrolling shoot'em up** game released in Japan the year 1996 by Psikyo. In the shoot'em up genre the player controls a character that has to defeat the enemies by shooting at them and defend itself through all the scenario. In the horizontal side-scrolling, the player controls the charcater's movement in four directions, but the its motion it is determined by the speed of the screen scrolling. Commonly, when you defeat an enemy, you have the chance of collecting power-ups, which improves character's defense or strength. The game also pertains to the Bullet Hell genre, a shoot'em up subgenre where the screen is fulled with bullets.  
 
-<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" width="420">
-<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" width="420">
+<img src="http://www.vizzed.com/vizzedboard/retro/user_screenshots/saves46/464992/TENGAIJ--Sengoku%20Blade%20Sengoku%20Ace%20Episode%20II%20%20Tengai_Apr26%2022_53_33.png" width="340">
+<img src="http://theisozone.com/images/screens/other-consoles-52279-51381161799.jpg" width="340">
 
 _Katana & Sho Gameplay_
 
