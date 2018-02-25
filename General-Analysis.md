@@ -18,6 +18,52 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 
 # Technical Profile
 ![Arcade](https://r.mprd.se/MAME/pcb/sngkace.png)
+ * ### Specs for Arcade:
+
+ * Manufacturer: Psikyo
+
+*  Year: 1996
+
+*  Class: Wide Release
+
+*  Genre: Shooter
+
+*  * Monitor:
+
+
+*  Orientation: Horizontal
+
+*  Type: Raster: Standard Resolution:
+
+*  *  * 
+          HORIZONTAL                    VERTICAL
+Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
+   Scan Period: 63.6 µSec       Scan Period: 16.7 mSec
+  Active Video: 46.9 µSec      Active Video: 15.3 mSec
+   Video Delay: 11.9 µSec       Video Delay:  1.2 mSec
+    Sync Pulse:  4.7 µSec        Sync Pulse:  0.2 mSec
+     Scan Line: 456 Pixels           Screen: 262 Lines
+    Resolution: 336 Pixels       Resolution: 240 Lines
+    Clock Freq: 7.16 MHz
+
+*  CRT: Color
+
+*  Conversion Class: JAMMA
+
+*  Number of Simultaneous Players: 2
+
+*  Maximum number of Players: 2
+
+*  Gameplay: Joint
+
+*  Control Panel Layout: Multiple Player
+
+*  
+* Sound: Amplified Mono (one channel)
+
+*  * Cabinet Style:
+
+ 
 # History of the game
 
 # References
@@ -25,3 +71,4 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 * [Game Genre's: Shmups](https://classes.soe.ucsc.edu/cmps080k/Winter07/lectures/shmups.pdf)
 * [Space Invaders](https://www.giantbomb.com/space-invaders/3030-5099/)
 * [Gunbird](https://www.arcade-museum.com/game_detail.php?game_id=8044)
+***
