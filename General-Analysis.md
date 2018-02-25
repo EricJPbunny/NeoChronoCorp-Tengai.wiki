@@ -28,23 +28,27 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 
 *  Genre: Shooter
 
-*  * Monitor:
+***
+
+*  ### Monitor:
 
 
-*  Orientation: Horizontal
+-Orientation: Horizontal
 
-*  Type: Raster: Standard Resolution:
+-Type: Raster: Standard Resolution:
 
-*  *  * 
-          HORIZONTAL                    VERTICAL
-Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
-   Scan Period: 63.6 µSec       Scan Period: 16.7 mSec
-  Active Video: 46.9 µSec      Active Video: 15.3 mSec
-   Video Delay: 11.9 µSec       Video Delay:  1.2 mSec
-    Sync Pulse:  4.7 µSec        Sync Pulse:  0.2 mSec
-     Scan Line: 456 Pixels           Screen: 262 Lines
-    Resolution: 336 Pixels       Resolution: 240 Lines
-    Clock Freq: 7.16 MHz
+| Horizontal  | Vertical | 
+| ------------- | ------------- |
+| Scan Frequency: 15.72 KHz  | Scan Frequency: 60.0 Hz  | 
+| Scan Period: 63.6 µSec  | Scan Period: 16.7 mSec  | 
+| Active Video: 46.9 µSec  | Active Video: 15.3 mSec  | 
+| Video Delay: 11.9 µSec   | Video Delay:  1.2 mSec  | 
+| Sync Pulse:  4.7 µSec   | Sync Pulse:  0.2 mSec  | 
+| Scan Line: 456 Pixels  | Screen: 262 Lines  | 
+| Resolution: 336 Pixels  | Resolution: 240 Lines  | 
+ | Clock Freq: 7.16 MHz   | |
+       
+***
 
 *  CRT: Color
 
@@ -58,12 +62,19 @@ Scan Frequency: 15.72 KHz    Scan Frequency: 60.0 Hz
 
 *  Control Panel Layout: Multiple Player
 
-*  
 * Sound: Amplified Mono (one channel)
 
-*  * Cabinet Style:
+***
 
- 
+*  ### Cabinet Style:
+*  Upright/Standard:
+ This cabinet style refers to any coin operated machine that is placed directly on top of the floor. The size ranges from 5 to 6 feet tall (1.5 to 1.8 meters). Controls are placed perpendicular (or close to perpendicular) to the monitor and at waist level. A coin door is found below the control panel. The sides of the cabinet often display themed art.
+<img src="https://www.arcaderewind.com.au/wp-content/uploads/2016/10/SF-Upright.jpg" width="420">
+<img src="https://www.arcaderewind.com.au/wp-content/uploads/2016/10/Arcade-Rewind-60-in-1-upright-machine-img2.jpg" width="420">
+
+
+*** 
+
 # History of the game
 
 # References
