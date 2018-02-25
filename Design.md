@@ -213,6 +213,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Miko|Katana**
 
+In the ending with Miko and Katana, as a winning gift Katana gives Miko the armor but Miko does not want it, while complaining she wakes up from the "nightmare" she was having noticing that it was all a dream.
+ 
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana1.png)
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana2.png)
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana3.png)
@@ -224,6 +226,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 
 **Miko|Tengai**
 
+The princess is dead and Tengai suggest to Miko that she disguise herself as the princess. Miko does it and Tengai continues with his journey to save the world while Miko is in the castle.
+
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai1.png)
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai2.png)
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai3.png)
@@ -234,6 +238,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai8.png)
 
 **Katana|Ayin**
+
+Katana gets her body back and discusses with Ayin what is she going to do to get back on it. She tells him to meet her in six days and if she becomes human again she wil be there. They meet six days later and they begin a journey together.
 
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin1.png)
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin2.png)
@@ -247,6 +253,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin10.png)
 
 **Katana|Yunis**
+
+The story behind this team play ending is that Kirie(Katana) becomes human again and proclaims the kiss Junis promised, beginning a new journey both women being "together".
 
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis1.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis2.png)
@@ -266,6 +274,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
 **Katana|Sho**
+
+
 
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho1.png)
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho2.png)
