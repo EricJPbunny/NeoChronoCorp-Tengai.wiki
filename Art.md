@@ -19,10 +19,10 @@
 <img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/0cfa7a7a7ee4c35e5e0a88b8ad324049/Miko3.BMP.png" width="380">
 
 * Katana
-<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/b3a9abb61a54d203464bbda97ecb4683/Katana1.BMP.png" width="380">
-<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x566/2b68fcbee7356178b6704bb06a376235/Katana3.BMP.png" width="380">
-<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x560/f5994671b62f8814a4af3dde86d0ba8b/Katana2.BMP.png" width="380">
-<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/6c310fe6c7513537407c47e5cbcd48f1/Katana4.BMP.png" width="400">
+<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/b3a9abb61a54d203464bbda97ecb4683/Katana1.BMP.png" width="200">
+<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x566/2b68fcbee7356178b6704bb06a376235/Katana3.BMP.png" width="200">
+<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x560/f5994671b62f8814a4af3dde86d0ba8b/Katana2.BMP.png" width="200">
+<img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/6c310fe6c7513537407c47e5cbcd48f1/Katana4.BMP.png" width="200">
 
 * Sho
 <img src="" width="420">
