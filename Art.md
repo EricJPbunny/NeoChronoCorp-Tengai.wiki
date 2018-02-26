@@ -36,19 +36,16 @@
 <img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x564/e330c84ed48d0eee82293bda6752618c/Junis2.BMP.png" width="260">
 <img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x563/791b9ca26f90090c8f968fc20544a6b8/Junis1.BMP.png" width="260">
 
-* Katana
 <img src="" width="260">
 <img src="" width="260">
 <img src="" width="260">
 <img src="" width="260">
 
-* Katana
 <img src="" width="260">
 <img src="" width="260">
 <img src="" width="260">
 <img src="" width="260">
 
-* Katana
 <img src="" width="260">
 <img src="" width="260">
 <img src="" width="260">
