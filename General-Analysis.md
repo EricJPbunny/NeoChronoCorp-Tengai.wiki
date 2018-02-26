@@ -76,10 +76,52 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 *** 
 
 # History of the game
+<img src="http://static.tvtropes.org/pmwiki/pub/images/psikyo.png" width="300">
+
+_Psikyo logo_
+
+Sengoku Blade, also known as Tengai, was released for arcade machines in 1996 by **Psikyo** as a sequel to their 1993 shooter Sengoku Ace. 
+Psikyo was a Japanese video game developer founded in 1992. The team developed arcade games, most of them vertically scrolling shoot’em ups (sengoku blade) and erotic mah-jong games. In 2005, Psikyo was defuncted.
+
+The game consists of choosing one of the five playable characters at the start and may unlock two more. The game takes place in an imaginative and futuristic version of feudal Japan featuring ninjas and steam-powered machinery. Items include a power-up to increase weapon power level, bombs, and bonus coins to increase score.
+
+Tengai was released originally for the arcades in 1996. On November 22 of that same year it was released for Sega Saturn. It was released as a two-disc double set.
+In 2004, the game was ported to PlayStation 2 as part of the Psikyo Shooting Collection Vol. 2: Sengoku Ace & Sengoku Blade by Taito.
+Finally, in 2014, the game was released internationally for iOS and Android mobile devices in Japanese, English and Korean.
+
+* **Arcade**: Japan, Psikyo, 1996
+<img src="http://photos.1highscore.com/Tengai-Jamma-Pandoras-Box-3-s47730-20160805094544.jpg" width="500">
+
+_Arcade machine_
+
+* **sega Saturn**: Japan, Psikyo, 1996
+<img src="https://i.ebayimg.com/images/g/eVMAAOSwPAxaEOYr/s-l300.jpg" width="500">
+
+_Sega Saturn cover_
+
+* **PlayStation 2**: Japan, Taito, 2004
+<img src="http://www.mobygames.com/images/covers/l/136058-psikyo-shooting-collection-vol-2-sengoku-ace-sengoku-blade-playstation-2-front-cover.jpg" width="500">
+
+_PlayStation 2 cover_
+
+* **iOS and Android mobile devices**: Mobirix, 2014
+<img src="https://pbs.twimg.com/media/DW-IneqXcAUeUVQ.jpg" width="500">
+
+_Mobile gameplay_
+
+* **Hardware** 
+
+        Arcade machines
+        Sega Saturn
+        PlayStation 2
+        iOs and Android mobile devices
 
 # References
 * [Scrolling Shoot'em up Genre](http://www.mobygames.com/game-group/genre-scrolling-shoot-em-up)
 * [Game Genre's: Shmups](https://classes.soe.ucsc.edu/cmps080k/Winter07/lectures/shmups.pdf)
 * [Space Invaders](https://www.giantbomb.com/space-invaders/3030-5099/)
 * [Gunbird](https://www.arcade-museum.com/game_detail.php?game_id=8044)
+* [Hardcore Gaming 101: Sengoku Blade](http://www.hardcoregaming101.net/sengoku-blade/)
+* [Wikipedia](https://en.wikipedia.org/wiki/Sengoku_Blade)
+
 ***
