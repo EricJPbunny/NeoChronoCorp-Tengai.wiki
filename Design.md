@@ -53,14 +53,14 @@ If you pick to follow the straight route with Miko you will face the main boss, 
 
 In the second ending with Miko you will defeat the monster being an alternative final boss and in the scene after you defeat him she will decide a gift for saving princess Futsu. The result of this decision ends with Miko choosing princess Futsu as her gift and Futsu accepting.
 
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute3.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute4.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute5.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute6.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute7.png)
-![MikoE2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute1.png) 
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute2.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute3.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute4.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute5.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute6.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute7.png)
+![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
 
  **TENGAI**
 
@@ -76,10 +76,10 @@ If you choose to go through **The Front Gate** route, Tengai would think that he
 
 If you choose to go through **The Secret Passage At The Bottom** route, Tengai will save the country.
 
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png) 
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png) 
-![TengaiE2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
+![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute1.png)
+![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png) 
+![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png) 
+![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
 
 **JUNIS**
 
@@ -99,14 +99,14 @@ If you choose to go through **The Front Gate** route, the King will think that J
 
 If you choose to enter The Secret Passage At The Bottom in the final stage with Junis, the result of this alternative path is that Jane saves Junis and loses the opportunity to tell her that she is her sister. 
 
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute5.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute6.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute7.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute8.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
-![JunisE2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute3.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute4.png) 
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute5.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute6.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute7.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute8.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
+![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
 
 **KATANA**
 
@@ -126,37 +126,37 @@ With Katana following the main route, after defeating the boss, she will proclai
 "Enter The Secret Passage At The Bottom" Route.
 If you take the alternative route Katana will find her real body and she will be once again Hagane.
 
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom3.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom4.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
-![KatanaE2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom1.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom2.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom3.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom4.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
+![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
 
 **SHO**
 
 "Break Through The Front Gate" Route.
 In this route Sho will find out that his father was possessed by an evil spirit. After this the castle crash against the ground and leaves an open ending not knowing if Sho and his father are alive or not.*//
 
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute3.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute4.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute5.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute6.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute1.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute2.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute3.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute4.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute5.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute6.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute7.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute8.png)
+![Sho E1](http://www.vgmuseum.com/end/arcade/c/tengsho-toproute9.png)
 
 **Ending 2**
 
 "Enter The Secret Passage At The Bottom" Route. 
 Sho will get his revenge in this ending by killing his father and letting his mother rest in peace.
 
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute3.png)
-![Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
+![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute1.png)
+![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
+![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute3.png)
+![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
 
 **AYIN**
 
@@ -176,13 +176,25 @@ In the main route Ayin will be searching for his sister like in the first editio
 
 If you enter the secret passage at the bottom, the ending will be slightly different but the main plot for Ayin is to find her sister not knowing she is back home, in this ending he will go to outer space trying to fins her and his journey will never end.
 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute3.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute4.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute5.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute6.png) 
-![Ayin](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute1.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute2.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute3.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute4.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute5.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute6.png) 
+![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
+
+**MARION**
+
+In this ending with the secret character Marion you will experience how she enters the main plot from Gunbird 2 making a big reference of her being in this new game of the saga. After the plug she discovers she has been in a dream recreating the story of sengoku blade II. She only has one main ending.
+
+![Marion E1](https://drive.google.com/open?id=1yg3xMXdVpvhk7UWnpS4yoFh7YKnbVhLY)
+![Marion E1](https://drive.google.com/open?id=1R3SVw3Z1PVEyMNXrdXSQ1Y7E1yDtTIxU)
+![Marion E1](https://drive.google.com/open?id=1PSjpauwqvbtD7h-Jk7ywN3e8OzCCpMh_)
+![Marion E1](https://drive.google.com/open?id=1956nCYcJtlxWbbp7HtprmCjJBLmIyxQy)
+![Marion E1](https://drive.google.com/open?id=1ptyv9tJ-q8WU9dKsUMpGtiJFNYVzs-Gs)
+![Marion E1](https://drive.google.com/open?id=15lj-FGrBEbpnyTROfvMGs2RMRCmBEsg6)
+
 
 **Bad Ending**
 
@@ -399,6 +411,30 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin8.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
+
+**Tengai|Marion**
+
+We observe Tengai blaming Marion because of her actions, suddenly Ash appears from out of nowhere stoping Tengai and telling him not to seak in that rude way to his beloved Marion, beating him and escaping with Marion back to "their own game".
+
+![Tengai|Marion](https://drive.google.com/open?id=1J0ME6E9y-o7D0rTLdn-BYkSreLrSSgdX)
+![Tengai|Marion](https://drive.google.com/open?id=1raP_R6lx9pmKXapMmAkIke3IwJlOM2KA)
+![Tengai|Marion](https://drive.google.com/open?id=1ddqnVnIOWN9ouEd61s-V4WTrAoPrVWad)
+![Tengai|Marion](https://drive.google.com/open?id=1rdcv5111ZapwZm2aFsC5TJck_raITBOW)
+![Tengai|Marion](https://drive.google.com/open?id=1HYWR5YINkvbT7Hf4upEcoLhMv_9fbgfx)
+![Tengai|Marion](https://drive.google.com/open?id=1YCIISRbO7Ej-ZldumKrqN7o79HU1Wsfu)
+![Tengai|Marion](https://drive.google.com/open?id=1pJsUQikk522DKgQkX-AsEFrqcTC-2YC4)
+
+**Marion|Miko**
+
+The first image we see is Miko dressing-down Marion, after this Ash appears and Miko falls in love with him asking him to marry her, Ash refuses because Miko has big boobs and he only likes little girls with little boobs.
+
+![Marion|Miko](https://drive.google.com/open?id=1T4yMoxEW7CW30GMfP_NZeXcEX-QF9HK5)
+![Marion|Miko](https://drive.google.com/open?id=1yLT0HSwqkoKzoLqUeyAOii12s1SVqTJK)
+![Marion|Miko](https://drive.google.com/open?id=1eTQpmadfj9QdXKIjP4de6AIStpgyyWRt)
+![Marion|Miko](https://drive.google.com/open?id=1-7eDPnSDl9slL16uTP1igWezJA9O8eXP)
+![Marion|Miko](https://drive.google.com/open?id=1PQh54ftSuppotqNt585HrXbG9xT14afM)
+![Marion|Miko](https://drive.google.com/open?id=1LYtLqb9pTF2KuTG0i9JabsCexGHWwHgf)
+
 
 # Analysis of each level
 # Gameplay
