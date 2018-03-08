@@ -30,14 +30,25 @@
 | ![Kaen](https://hg101.kontek.net/sengokuace/bladeart-a3.png) | Kaen | Kaen is one of the enemy boss characters. She has  became one of the symbols of the game|
 
 ## Game's plotline
+The game's plotline depends on the character we have chosen. There are two endings for each one in single-player modE. In the other hand, the two-players mode there is one ending for every character combination. The motivation and behaviour of the character depends with the character they are going with in cooperative mode. In single-player mode the ending lies on player final decision.
+
+The main plotline consists about the main characters rescueing princess Kuzu. All the characters have a different reason to save the princess. 
+* Koyori wants the reward offered by the king. 
+* Shoumaru wants to defeat his father, who is the Villain. He also wants to save the princess because he is in love with her.
+* Tengai is a wandering monk who wants that travels the world to find evil and destroy it. That's why he wants to save the princess.
+* Junis' main mission is to find her lost sister, Jane, who is still alive.
+* Katana's goal is to get back her body which has been stolen by the Villian.
+* Ayin's mission is to find her beloved lost sister.
+
 ### Endings
 Depending on the way you take in the final stage you will have to face a different ending.
-We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route.
+We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route. If you pick to follow the straight route with Miko you will face the main boss, but if entered **The Secret Passage At The Bottom** you will be redirected into the alternative ending which ends in a completely different way than the main one.
  
 **MIKO**
 
-"Break Through The Front Gate" Route".
-If you pick to follow the straight route with Miko you will face the main boss, but if entered "The Secret Passage At The Bottom" you will be redirected into the alternative ending which ends in a completely different way than the main one.In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
+* **Break Through The Front Gate Route**
+
+In this route Miko has to defeat the last boss of this path that will lead you to the ending scene in which the princess dies and Miko makes Basaro pretend to be her. After this Miko escapes.
 
  ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute1.png)
  ![MIKO E1](http://www.vgmuseum.com/end/arcade/c/tengmiko-toproute2.png)
@@ -64,7 +75,9 @@ In the second ending with Miko you will defeat the monster being an alternative 
 
  **TENGAI**
 
-If you choose to go through **The Front Gate** route, Tengai would think that he had saved the country, but at the end an an explosion will destroy the entire region.
+* **Break Through The Front Gate Route**
+
+If you choose this path, Tengai would think that he had saved the country, but at the end an explosion will destroy the entire region.
 
 ![TENGAI E1](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute1.png)
 ![TENGAI E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-toproute2.png)
@@ -82,6 +95,8 @@ If you choose to go through **The Secret Passage At The Bottom** route, Tengai w
 ![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
 
 **JUNIS**
+
+* **Break Through The Front Gate Route**
 
 If you choose to go through **The Front Gate** route, the King will think that Junis is dead, but that's not tru, Junis is getting away from the palace to blow it up.
 
@@ -186,15 +201,14 @@ If you enter the secret passage at the bottom, the ending will be slightly diffe
 
 **MARION**
 
-In this ending with the secret character Marion you will experience how she enters the main plot from Gunbird 2 making a big reference of her being in this new game of the saga. After the plug she discovers she has been in a dream recreating the story of sengoku blade II. She only has one main ending.
+In this ending with the secret character Marion, after defeat the Villian, the king offers her any reward she wants. She asks for being the main character in Gunbird 2. After the plug she discovers she has been in a dream recreating the story of Sengoku Blade II. She only has one main ending.
 
-![Marion E1](https://drive.google.com/open?id=1yg3xMXdVpvhk7UWnpS4yoFh7YKnbVhLY)
-![Marion E1](https://drive.google.com/open?id=1R3SVw3Z1PVEyMNXrdXSQ1Y7E1yDtTIxU)
-![Marion E1](https://drive.google.com/open?id=1PSjpauwqvbtD7h-Jk7ywN3e8OzCCpMh_)
-![Marion E1](https://drive.google.com/open?id=1956nCYcJtlxWbbp7HtprmCjJBLmIyxQy)
-![Marion E1](https://drive.google.com/open?id=1ptyv9tJ-q8WU9dKsUMpGtiJFNYVzs-Gs)
-![Marion E1](https://drive.google.com/open?id=15lj-FGrBEbpnyTROfvMGs2RMRCmBEsg6)
-
+<img src="https://pbs.twimg.com/media/DXzXA_5WsAAI5Y-.jpg" width=300>
+<img src="https://pbs.twimg.com/media/DXzXBDJWsAI-LjX.jpg" width=300>
+<img src="https://pbs.twimg.com/media/DXzXBAPWAAAQ1v5.jpg" width=300>
+<img src="https://pbs.twimg.com/media/DXzXBAAWkAAHpe8.jpg" width=300>
+<img src="https://pbs.twimg.com/media/DXzXkq8WkAAF95X.jpg" width=300>
+<img src="https://pbs.twimg.com/media/DXzXkq1XkAUtbXG.jpg" width=300>
 
 **Bad Ending**
 
