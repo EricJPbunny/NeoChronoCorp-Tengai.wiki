@@ -46,7 +46,7 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 | Sync Pulse:  4.7 µSec   | Sync Pulse:  0.2 mSec  | 
 | Scan Line: 456 Pixels  | Screen: 262 Lines  | 
 | Resolution: 336 Pixels  | Resolution: 240 Lines  | 
- | Clock Freq: 7.16 MHz   | |
+| Clock Freq: 7.16 MHz   | |
        
 ***
 
@@ -72,6 +72,13 @@ Shoot'em up genre reached its popularity peak in the 80's due to Space Invaders 
 <img src="https://www.arcaderewind.com.au/wp-content/uploads/2016/10/SF-Upright.jpg" width="420">
 <img src="https://www.arcaderewind.com.au/wp-content/uploads/2016/10/Arcade-Rewind-60-in-1-upright-machine-img2.jpg" width="420">
 
+### Arcade Tengai Machine Technical Profile
+
+| Components  |  |
+| ------------- | ------------- |
+| Main CPU  | Motorola 68EC020 (@ 16 Mhz)  |
+| Sound CPU  |  Zilog Z80 (@ 4 Mhz)  |
+| Sound Chips  | YMF278B (@ 33.8688 Mhz)  |
 
 *** 
 
@@ -94,8 +101,8 @@ Finally, in 2014, the game was released internationally for iOS and Android mobi
 
 _Arcade machine_
 
-* **sega Saturn**: Japan, Psikyo, 1996
-<img src="https://i.ebayimg.com/images/g/eVMAAOSwPAxaEOYr/s-l300.jpg" width="500">
+* **Sega Saturn**: Japan, Psikyo, 1996
+<img src="https://pbs.twimg.com/media/DXyrRjBWkAAHs1a.jpg" width="500">
 
 _Sega Saturn cover_
 
@@ -123,5 +130,6 @@ _Mobile gameplay_
 * [Gunbird](https://www.arcade-museum.com/game_detail.php?game_id=8044)
 * [Hardcore Gaming 101: Sengoku Blade](http://www.hardcoregaming101.net/sengoku-blade/)
 * [Wikipedia](https://en.wikipedia.org/wiki/Sengoku_Blade)
+* [Arcade Technical Profile](https://www.arcade-history.com/?n=tengai-sengoku-ace-episode-ii&page=detail&id=2869)
 
 ***
