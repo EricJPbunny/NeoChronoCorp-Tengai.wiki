@@ -28,6 +28,7 @@
 | ------------- | ------------- | ------------- |
 | ![Ash](https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045) | Ash | Ash is a 28 year old German inventor. He flies thanks to a Jetpack. He appears in all the team endings with Marion, where we can observe that he's a pedophile. He is voiced by Ryōtarō Okiayu. |
 | ![Kaen](https://hg101.kontek.net/sengokuace/bladeart-a3.png) | Kaen | Kaen is one of the enemy boss characters. She has  became one of the symbols of the game|
+| ![Jane Hayate](https://hg101.kontek.net/sengokuace/bladeart-a3.png) | Jane Hayate | She is the protagonist of Sengoku Ace (the firts game of the saga). After the first game, she disappeared from the map and his young sister Junis goes to find her. In one of the endings Junis is saved by her even no she doesn't  She is an Action Girl and a Cool Big Sister for Junis |
 | ![Princess Futsu](https://pbs.twimg.com/media/DX1LztnW4AAzc3D.png:large) | Princess Futsu | Little Princess who has been kidnapped. His father (the king), is offering a reward to those who help him rescue her |
 | <img src="https://pbs.twimg.com/media/DX1SMLAWAAABp3u.jpg" width="475">| King | King of the king, whose daughter has been kidnapped and is giving a reward to those who help him rescue her |
 ## Game's plotline
