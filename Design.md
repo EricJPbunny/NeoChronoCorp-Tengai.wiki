@@ -699,13 +699,16 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150"> | Demon | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7e445fc7d2fe0b8466dd46da2189669d/robot_hand.bmp" width="150"> | Robot hand | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d284ae691b0871668ee0df479b053288/shooting_tower.bmp" width="150"> | Shooting tower | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/4184615683561e5d9bacc24c7a4141ae/blue_armored.bmp" width="150"> | Blue big armored enemy | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/dc815ead3eb440e8dc4d7ebd0f411728/red_devil.bmp" width="150"> | Red Devil | 0 | 0 | 0 |
 
 ### "Break Through The Front Gate" Route
 
