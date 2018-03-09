@@ -13,6 +13,8 @@
 
  1.3.[Game's plotline](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#games-plotline)
 ## Characters
+Tengai has 7 playable characters. There are 5 playable characters, and 2 secret ones. Each one has his own personality, motivations and abilities.
+
 | Character  | Name | Information |
 | ------------- | ------------- | ------------- |
 | ![Koyori Miko](http://i39.tinypic.com/v5izpw.png) | Koyori/ Miko  | Kayori, as is known in the Japanese version, or Miko (in the UE/US version) is a 17 year old maiden. She has a spirit called Basaro that helps in battle. She has got a very noticeable cleaveage and very big breasts. She fights throwing _ofuda_ sells and with the help of Basaro she defeats the enemies. |
@@ -26,26 +28,29 @@
 ## Non playable characters
 | Character  | Name | Information |
 | ------------- | ------------- | ------------- |
-| ![Ash](https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045) | Ash | Ash is a 28 year old German inventor. He flies thanks to a Jetpack. He appears in all the team endings with Marion, where we can observe that he's a pedophile. He is voiced by Ryōtarō Okiayu. |
-| ![Kaen](https://hg101.kontek.net/sengokuace/bladeart-a3.png) | Kaen | Kaen is one of the enemy boss characters. She has  became one of the symbols of the game|
+| <img src="https://vignette.wikia.nocookie.net/psikyo/images/b/b1/Ash.png/revision/latest?cb=20160528015045" width="200"> | Ash | Ash is a 28 year old German inventor. He flies thanks to a Jetpack. He appears in all the team endings with Marion, where we can observe that he's a pedophile. He is voiced by Ryōtarō Okiayu. |
+| <img src="https://hg101.kontek.net/sengokuace/bladeart-a3.png" width="200"> | Kaen | Kaen is one of the enemy boss characters. She has  became one of the symbols of the game|
 | ![Jane Hayate](https://hg101.kontek.net/sengokuace/bladeart-a3.png) | Jane Hayate | She is the protagonist of Sengoku Ace (the firts game of the saga). After the first game, she disappeared from the map and his young sister Junis goes to find her. In one of the endings Junis is saved by her even no she doesn't  She is an Action Girl and a Cool Big Sister for Junis |
 | ![Princess Futsu](https://pbs.twimg.com/media/DX1LztnW4AAzc3D.png:large) | Princess Futsu | Little Princess who has been kidnapped. His father (the king), is offering a reward to those who help him rescue her |
-| <img src="https://pbs.twimg.com/media/DX1SMLAWAAABp3u.jpg" width="475">| King | King of the king, whose daughter has been kidnapped and is giving a reward to those who help him rescue her |
+| <img src="https://pbs.twimg.com/media/DX1SMLAWAAABp3u.jpg" width="475">| King | King of the East Lands, whose daughter has been kidnapped and is giving a reward to those who help him rescue her |
 ## Game's plotline
-The game's plotline depends on the character we have chosen. There are two endings for each one in single-player modE. In the other hand, the two-players mode there is one ending for every character combination. The motivation and behaviour of the character depends with the character they are going with in cooperative mode. In single-player mode the ending lies on player final decision.
+The game's plotline depends on the character we have chosen. There are two endings for each one in single-player mode, except for Marion who only has one ending. In the other hand, the two-players mode there is one ending for every character combination. The motivation and behaviour of the character depends with the character they are going with in cooperative mode. In single-player mode the ending lies on player final decision, when he has to chose either **Break Through the Front Door** or **Enter The Secret Passage at the Bottom**.
 
 The main plotline consists about the main characters rescueing princess Kuzu. All the characters have a different reason to save the princess. 
 * Koyori wants the reward offered by the king. 
 * Shoumaru wants to defeat his father, who is the Villain. He also wants to save the princess because he is in love with her.
-* Tengai is a wandering monk who wants that travels the world to find evil and destroy it. That's why he wants to save the princess.
+* Tengai is a wandering monk who travels the world to find evil and destroy it. That is why he wants to save the princess.
 * Junis' main mission is to find her lost sister, Jane, who is still alive.
 * Katana's goal is to get back her body which has been stolen by the Villian.
-* Ayin's mission is to find her beloved lost sister.
+* Ayin's mission is to find her beloved lost sister Asuka.
+
+<img src="https://pbs.twimg.com/media/DX3RC2rWsAUKqYR.jpg" width="600">
 
 ### Endings
 Depending on the way you take in the final stage you will have to face a different ending.
-We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route. If you pick to follow the straight route with Miko you will face the main boss, but if entered **The Secret Passage At The Bottom** you will be redirected into the alternative ending which ends in a completely different way than the main one.
+We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route. If you pick to follow the straight route you will face the main boss, but if entered **The Secret Passage At The Bottom** you will be redirected into the alternative ending which ends in a completely different way than the main one.
  
+### Single Player Mode
 * [Miko's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#mikos-endings) (Ending 1 & 2)
 * [Tengai's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengais-endings) (Ending 3 & 4)
 * [Juni's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis-endings) (Ending 5 & 6)
@@ -54,27 +59,41 @@ We separate the two ways of ending the game with each character by a factor of t
 * [Ayin's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayins-endings) (Ending 11 & 12)
 * [Marion's Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marions-endings) (Ending 13)
 * [Bad Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#bad-ending) (Ending 14)
-* [Miko & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko&ayinending) (Ending 15)
-* [Miko & Katana Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko&katanaending) (Ending 16)
-* [Miko & Tengai Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko&tengaiending) (Ending 17)
-* [Katana & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana&ayinending) (Ending 18)
-* [Katana & Yunis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana&yunisending) (Ending 19)
-* [Katana & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana&shoending) (Ending 20)
-* [Tengai & Katana Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai&katanaending) (Ending 21)
-* [Tengai & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai&shoending)
+### Cooperative Mode
+* [Miko & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko--ayin-ending) (Ending 15)
+* [Miko & Katana Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko--katana-ending) (Ending 16)
+* [Miko & Tengai Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#miko--tengai-ending) (Ending 17)
+* [Katana & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana--ayin-ending) (Ending 18)
+* [Katana & Yunis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana--yunis-ending) (Ending 19)
+* [Katana & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katana--sho-ending) (Ending 20)
+* [Tengai & Katana Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai--katana-ending) (Ending 21)
+* [Tengai & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai--sho-ending)
 (Ending 22)
-* [Tengai & Junis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai&junisending)
+* [Tengai & Junis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengai--junis-ending)
 (Ending 23)
-* [Junis & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis&ayinending)
+* [Junis & Ayin Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis--ayin-ending)
 (Ending 24)
-* [Junis & Miko Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis&mikoending)
+* [Junis & Miko Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis--miko-ending)
 (Ending 25)
-* [Sho & Miko Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#sho&mikoending)
+* [Sho & Miko Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#sho--miko-ending)
 (Ending 26)
-* [Ayin & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayin&shoending)
+* [Sho & Junis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#sho--junis-ending)
 (Ending 27)
-* [Ayin & Tengai Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayin&tengaiending)
+* [Ayin & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayin--sho-ending)
 (Ending 28)
+* [Ayin & Tengai Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayin--tengai-ending)
+(Ending 29)
+* [Marion & Tengai Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marion--tengai-ending)
+(Ending 30)
+* [Marion & Miko Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marion--miko-ending)
+(Ending 31)
+* [Marion & Sho Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marion--sho-ending)
+(Ending 32)
+* [Marion & Junis Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marion--junis-ending)
+(Ending 33)
+* [Marion & Katana Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marion--katana-ending)
+(Ending 34)
+
 
 
 
@@ -376,6 +395,8 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 
 * **Ending 21**
 
+In Tengai & Katana Ending, Tengai transfers Katana's soul into her body and he discovers that Katana is a woman. He dresses Katana with a schoolgirl uniform.
+
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana1.png)
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana2.png)
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana3.png)
@@ -392,6 +413,8 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 
 * **Ending 22**
 
+Sho is sad because of his father's death. Tengai tries to cheer him up by taking Sho in a journey where they will defeat evil spirits.
+
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho1.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho2.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho3.png)
@@ -403,6 +426,8 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 ### Tengai & Junis Ending
 
 * **Ending 23**
+
+Tengai advises Junis to quit being a ninja and to have an ordinary life. After this, he dresses her as a schoolgirl.
 
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis1.png)
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis2.png)
@@ -417,6 +442,8 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 ### Junis & Ayin Ending
 
 * **Ending 24**
+
+Junis asks Ayin how can he flies without a magical crystal. He says that he actually have one and that a witch 
 
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin1.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin2.png)
@@ -497,7 +524,7 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
-### Tengai & Marion Ending
+### Marion & Tengai Ending
 
 * **Ending 30**
 
@@ -523,6 +550,19 @@ The first image we see is Miko dressing-down Marion, after this Ash appears and 
 ![Marion|Miko](https://drive.google.com/open?id=1-7eDPnSDl9slL16uTP1igWezJA9O8eXP)
 ![Marion|Miko](https://drive.google.com/open?id=1PQh54ftSuppotqNt585HrXbG9xT14afM)
 ![Marion|Miko](https://drive.google.com/open?id=1LYtLqb9pTF2KuTG0i9JabsCexGHWwHgf)
+
+### Marion & Sho Ending
+
+* **Ending 32**
+
+### Marion & Junis Ending
+
+* **Ending 33**
+
+### Marion & Katana
+
+* **Ending 34**
+
 
 
 # Analysis of each level
