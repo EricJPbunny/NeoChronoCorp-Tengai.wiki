@@ -45,12 +45,13 @@ Depending on the way you take in the final stage you will have to face a differe
 We separate the two ways of ending the game with each character by a factor of taking or not the secret passage at the bottom of the route. If you pick to follow the straight route with Miko you will face the main boss, but if entered **The Secret Passage At The Bottom** you will be redirected into the alternative ending which ends in a completely different way than the main one.
  
 * [Miko's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#mikos-endings) (Ending 1 & 2)
-* [Tengai's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#tengais-endings) (Ending 2 & 3)
-* [Juni's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#junis-endings)
-* [Katana's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#junis-endings)
-* [Shomaru Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#junis-endings)
-* [Ayin's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#junis-endings)
-* [Marion's Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Designt#junis-endings)
+* [Tengai's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#tengais-endings) (Ending 3 & 4)
+* [Juni's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#junis-endings) (Ending 5 & 6)
+* [Katana's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#katanas-endings) (Ending 7 & 8)
+* [Shomaru's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#shomarus-endings) (Ending 9 & 10)
+* [Ayin's Endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#ayins-endings) (Ending 11 & 12)
+* [Marion's Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#marions-endings) (Ending 13)
+* [Bad Ending](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#bad-ending) (Ending 14)
 
 ## Miko's Endings
 
@@ -237,7 +238,9 @@ Upon losing, all characters will have the same bad ending where the world will h
 
 Depending on the combination of the characters you choose in the teamplay mode there will be different endings.
 
-**Miko|Ayin**
+## Miko & Ayin Ending
+
+* **Ending 15**
 
 In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send him to space to obtain alone the reward. But when she personates Ayin she will find out a maiden has already taken al the reward. And while Ayin is in outer space whining about himself being a complete fool.
 
@@ -253,7 +256,9 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin10.png)
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
 
-**Miko|Katana**
+## Miko & Katana Ending
+
+* **Ending 16**
 
 In the ending with Miko and Katana, as a winning gift Katana gives Miko the armor but Miko does not want it, while complaining she wakes up from the "nightmare" she was having noticing that it was all a dream.
  
@@ -266,7 +271,9 @@ In the ending with Miko and Katana, as a winning gift Katana gives Miko the armo
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana7.png)
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana8.png)
 
-**Miko|Tengai**
+## Miko & Tengai Ending
+
+* **Ending 17**
 
 The princess is dead and Tengai suggest to Miko that she disguise herself as the princess. Miko does it and Tengai continues with his journey to save the world while Miko is in the castle.
 
@@ -279,7 +286,9 @@ The princess is dead and Tengai suggest to Miko that she disguise herself as the
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai7.png)
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai8.png)
 
-**Katana|Ayin**
+## Katana & Ayin Ending
+
+* **Ending 18**
 
 Katana gets her body back and discusses with Ayin what is she going to do to get back on it. She tells him to meet her in six days and if she becomes human again she wil be there. They meet six days later and they begin a journey together.
 
@@ -294,7 +303,9 @@ Katana gets her body back and discusses with Ayin what is she going to do to get
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin9.png)
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin10.png)
 
-**Katana|Yunis**
+## Katana & Yunis Ending
+
+* **Ending 19**
 
 The story behind this team play ending is that Kirie(Katana) becomes human again and proclaims the kiss Junis promised, beginning a new journey both women being "together".
 
@@ -315,9 +326,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis16.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
-**Katana|Sho**
+## Katana & Sho
 
-
+* **Ending 20**
 
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho1.png)
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho2.png)
@@ -333,7 +344,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho12.png)
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho13.png)
 
-**Tengai|Katana**
+## Tengai & Katana Ending
+
+* **Ending 21**
 
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana1.png)
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana2.png)
@@ -347,7 +360,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana10.png)
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana11.png)
 
-**Tengai|Sho**
+## Tengai & Sho Ending
+
+* **Ending 22**
 
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho1.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho2.png)
@@ -357,7 +372,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho6.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho7.png)
 
-**Tengai|Junis**
+## Tengai & Junis Ending
+
+* **Ending 23**
 
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis1.png)
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis2.png)
@@ -369,7 +386,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis8.png)
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis9.png)
 
-**Junis|Ayin**
+## Junis & Ayin Ending
+
+* **Ending 24**
 
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin1.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin2.png)
@@ -381,7 +400,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin8.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin9.png)
 
-**Junis|Miko**
+## Junis & Miko Ending
+
+* **Ending 25**
 
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis1.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis2.png)
@@ -390,7 +411,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis5.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis6.png)
 
-**Sho|Miko**
+## Sho & Miko Ending
+
+* **Ending 26**
 
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho1.png)
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho2.png)
@@ -404,7 +427,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho10.png)
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho11.png)
 
-**Sho|Junis**
+## Sho & Junis Ending
+
+* **Ending 27**
 
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis1.png)
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis2.png)
@@ -418,7 +443,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis10.png)
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis11.png)
 
-**Ayin|Sho**
+## Ayin & Sho Ending
+
+* **Ending 28**
 
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin1.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin2.png)
@@ -427,7 +454,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin5.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin6.png)
 
-**Ayin|Tengai**
+## Ayin & Tengai Ending
+
+* **Ending 29**
 
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin1.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin2.png)
@@ -440,7 +469,9 @@ The story behind this team play ending is that Kirie(Katana) becomes human again
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
-**Tengai|Marion**
+## Tengai & Marion Ending
+
+* **Ending 30**
 
 We observe Tengai blaming Marion because of her actions, suddenly Ash appears from out of nowhere stoping Tengai and telling him not to seak in that rude way to his beloved Marion, beating him and escaping with Marion back to "their own game".
 
@@ -452,7 +483,9 @@ We observe Tengai blaming Marion because of her actions, suddenly Ash appears fr
 ![Tengai|Marion](https://drive.google.com/open?id=1YCIISRbO7Ej-ZldumKrqN7o79HU1Wsfu)
 ![Tengai|Marion](https://drive.google.com/open?id=1pJsUQikk522DKgQkX-AsEFrqcTC-2YC4)
 
-**Marion|Miko**
+## Marion & Miko Ending
+
+* **Ending 31**
 
 The first image we see is Miko dressing-down Marion, after this Ash appears and Miko falls in love with him asking him to marry her, Ash refuses because Miko has big boobs and he only likes little girls with little boobs.
 
