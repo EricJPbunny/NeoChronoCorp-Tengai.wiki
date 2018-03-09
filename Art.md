@@ -1,12 +1,80 @@
 # Mood Analysis
+
+1. [Art Mood](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art#art-mood)
+2. [Sprites](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art#sprites)
+3. [Level Art](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art#level-art)
+
+
+## Art Mood
+Tengai art mood is a combination between steampunk technology, traditional japanese religion and ancient magic. The whole stage is set in a futuristic sci-fi feudal Japan. Tengai also has an humoristic humour, as we can observe in Ayin's concept art or in some endings. This
+
+## Concept Art
+1.1 [Artwork](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art#artwork)
+
+1.2 [Sketches]()
+
+1.3 [Instruction Material]()
+
+1.4 [Promotion Material]()
+
+1.5 [Additional Art]()
+
+### Artwork
+
+<img src="https://pbs.twimg.com/media/DX3o4UBWsAAT5GW.jpg" width="400">
+
+*Tengai Cover*
+
+* Characters
+
+<img src="https://pbs.twimg.com/media/DX3o4TcW4AETNue.jpg" width="400">
+
+*Miko*
+
 ***
-## Mood
- Humoristic
- Sci-Fi
- Traditional Japan
-## Concept art
-### Characters
-* Tengai
+
+<img src="https://pbs.twimg.com/media/DX3o4TqXkAIZ5vF.jpg" width="400">
+
+*Tengai*
+
+***
+
+<img src="https://pbs.twimg.com/media/DX3o4TvW0AAHCoZ.jpg" width="400">
+
+
+*Sho*
+
+***
+
+<img src="https://pbs.twimg.com/media/DX3o99aW0AACMRZ.jpg" width="400">
+
+
+*Katana*
+
+***
+
+<img src="https://pbs.twimg.com/media/DX3o99oWkAAUYAp.jpg" width="400">
+
+
+*Junis*
+
+***
+
+<img src="https://pbs.twimg.com/media/DX3o99CXUAAiJsq.jpg" width="400">
+
+
+*Ayin*
+
+***
+
+<img src="https://pbs.twimg.com/media/DX3sDA6W4AAgiiy.jpg" width="400">
+
+
+*Marion*
+
+***
+
+
 
 <img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x561/4d910d255f671198128af5954bbebb04/Tengai4.BMP.png" width="260">
 <img src="https://trello-attachments.s3.amazonaws.com/5a8aa8a1738d480f64de615f/600x562/ff67720686eb0bc2837423c7e9c1d5f4/Tengai2.BMP.png" width="260">
