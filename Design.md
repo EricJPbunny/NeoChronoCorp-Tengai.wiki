@@ -635,12 +635,13 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 |
-| 0 | Demon wheel | 0 | 0 | 0 |
-| 0 | Demon peg-top | 0 | 0 | 0 |
-| 0 | Pagoda | 0 | 0 | 0 |
-| 0 | Demon cannontank | 0 | 0 | 0 | 
-| 0 | Wolf's float | 0 | 0 | 0 |
-| 0 | BOSS: DEVIL'S FACE| 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red Ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f5ab116d55b453e33625fd18df740912/demon_wheel.bmp" width="150"> | Demon wheel | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150">  | Demon | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9438753404ef3c085aac2315f428e560/pagoda.bmp" width="150"> | Pagoda | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/465d622f9799a9cea5ed2abf2799a9ef/demon_cannontank.bmp" width="150"> | Demon cannontank | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/53e517ffe2b5cda0f6fd6e56cd2866f2/wolf_s_float.bmp" width="150"> | Wolf's float | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7141140401f1958db2f628f762cf86d3/demon_face.bmp" width="150"> | BOSS: DEVIL'S FACE| 0 | 0 | 0 | 
 
 ### Sea's Stage
 
@@ -658,10 +659,9 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
-| 0 | Green ship | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9a369b6dad29966d217d0264ca131d78/velociraptor_robot.PNG" width="150">  | Velociraptor robot | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b6b747c06bc690bdf226d929bfc4463a/ninja.PNG" width="150"> | Ninja | 0 | 0 | 0 |
-| 0 | Big Pagoda | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7c7fd72248b1d38cf5149b70dce9a895/big_pagoda.PNG" width="150"> | Big Pagoda | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8eaee48273b95ce249c356c3f807a318/red_seed.PNG" width="150"> | Red seed | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6d8824f4014c3653efb775403ba2092a/worm.PNG" width="150"> | Worm | 0 | 0 | 0 | 
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3775633fd93cae2d53a9e6218ff6b8bb/earthworm_tank.PNG" width="150"> | Earthworm tank | 0 | 0 | 0 |
