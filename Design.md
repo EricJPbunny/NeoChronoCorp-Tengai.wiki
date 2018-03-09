@@ -508,7 +508,7 @@ Junis will try to comfort Sho telling him she can be his mother if he wants it, 
 
 * **Ending 28**
 
-Sho's amster Ayin will die in his arms, but his memory will alwas rest in Sho's heart.
+Sho's master Ayin will die in his arms, but his memory will alwas rest in Sho's heart.
 
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin1.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin2.png)
