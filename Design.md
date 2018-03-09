@@ -604,6 +604,143 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 <img src="https://pbs.twimg.com/media/DX3eHweW4AAexqH.jpg" width="300">
 
 # Analysis of each level
+
+2.1. [Enemies](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#enemies)
+
+2.2. [Items](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#items)
+
+2.3. [Difficulty](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#difficulty)
+
+## Enemies
+2.1.1. [Budhist Temple's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#budhist-temples-stage)
+
+2.1.2. [Sea's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#seas-stage)
+
+2.1.3. [Forest's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#forests-stage)
+
+2.1.4. [Air's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#airs-stage)
+
+2.1.5. [Feudal Town's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#feudal-towns-stage)
+
+2.1.6. [Feudal Castle's Stage](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#feudal-castles-stage)
+
+2.1.7. ["Break Through The Front Gate" Route](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#break-through-the-front-gate-route)
+
+2.1.8. ["The Secret Passage At The Bottom" Route](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#the-secret-passage-at-the-bottom-route)
+
+2.1.9. [Mid-Bosses](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#midbosses)
+
+### Budhist Temple's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| Green ship | 0 | 0 | 0 |
+| Red ship | 0 | 0 | 0 |
+| Demon wheel | 0 | 0 | 0 |
+| Demon peg-top | 0 | 0 | 0 |
+| Pagoda | 0 | 0 | 0 |
+| Demon cannontank | 0 | 0 | 0 | 
+| Wolf's float | 0 | 0 | 0 |
+| BOSS: DEVIL'S FACE| 0 | 0 | 0 | 
+
+### Sea's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| Red ship | 0 | 0 | 0 |
+| Green ship | 0 | 0 | 0 |
+| Green rooster ship | 0 | 0 | 0 |
+| Samurai cannonmen | 0 | 0 | 0 |
+| Oriental genie | 0 | 0 | 0 |
+| Robot Fish | 0 | 0 | 0 | 
+| BOSS: TURTLETANK | 0 | 0 | 0 |
+
+### Forest's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| Green ship | 0 | 0 | 0 |
+| Velociraptor robot | 0 | 0 | 0 |
+| Ninja | 0 | 0 | 0 |
+| Big Pagoda | 0 | 0 | 0 |
+| Red seed | 0 | 0 | 0 |
+| Worm | 0 | 0 | 0 | 
+| Earthworm tank | 0 | 0 | 0 |
+| BOSS: QUEEN BEE| 0 | 0 | 0 | 
+
+### Air's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| Double dagger drone | 0 | 0 | 0 |
+| Bee dron | 0 | 0 | 0 |
+| Samurai archer | 0 | 0 | 0 |
+| Death's ship | 0 | 0 | 0 |
+| Balloon | 0 | 0 | 0 |
+| Crystal Gunner | 0 | 0 | 0 | 
+| BOSS: FLYING LIONBOT | 0 | 0 | 0 |
+
+### Feudal Town's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 |
+
+### Feudal Castle's Stage
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 |
+
+### "Break Through The Front Gate" Route
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 |
+
+### "The Secret Passage At The Bottom" Route
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 |
+
+### Mid-Bosses
+
+| Name | Description | Score | Item |
+|----|-----| ---- | ---- | 
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 |
+
+
 # Gameplay
 # Controls
 
