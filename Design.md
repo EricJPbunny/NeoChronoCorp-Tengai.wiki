@@ -530,13 +530,13 @@ Junis asks Ayin how can he flies without a magical crystal. He says that he actu
 
 We observe Tengai blaming Marion because of her actions, suddenly Ash appears from out of nowhere stoping Tengai and telling him not to seak in that rude way to his beloved Marion, beating him and escaping with Marion back to "their own game".
 
-![Tengai|Marion](https://drive.google.com/open?id=1J0ME6E9y-o7D0rTLdn-BYkSreLrSSgdX)
-![Tengai|Marion](https://drive.google.com/open?id=1raP_R6lx9pmKXapMmAkIke3IwJlOM2KA)
-![Tengai|Marion](https://drive.google.com/open?id=1ddqnVnIOWN9ouEd61s-V4WTrAoPrVWad)
-![Tengai|Marion](https://drive.google.com/open?id=1rdcv5111ZapwZm2aFsC5TJck_raITBOW)
-![Tengai|Marion](https://drive.google.com/open?id=1HYWR5YINkvbT7Hf4upEcoLhMv_9fbgfx)
-![Tengai|Marion](https://drive.google.com/open?id=1YCIISRbO7Ej-ZldumKrqN7o79HU1Wsfu)
-![Tengai|Marion](https://drive.google.com/open?id=1pJsUQikk522DKgQkX-AsEFrqcTC-2YC4)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dYX4WsAAD47Z.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dYWkX4AcOYtJ.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dYVvXUAAh2js.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dYWcXkAEAa8m.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dsARX0AAoUPE.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dsAgW4AE4Nkr.jpg)
+![Marion|Tengai](https://pbs.twimg.com/media/DX3dsBNXUAAfmkn.jpg)
 
 ### Marion & Miko Ending
 
@@ -544,26 +544,54 @@ We observe Tengai blaming Marion because of her actions, suddenly Ash appears fr
 
 The first image we see is Miko dressing-down Marion, after this Ash appears and Miko falls in love with him asking him to marry her, Ash refuses because Miko has big boobs and he only likes little girls with little boobs.
 
-![Marion|Miko](https://drive.google.com/open?id=1T4yMoxEW7CW30GMfP_NZeXcEX-QF9HK5)
-![Marion|Miko](https://drive.google.com/open?id=1yLT0HSwqkoKzoLqUeyAOii12s1SVqTJK)
-![Marion|Miko](https://drive.google.com/open?id=1eTQpmadfj9QdXKIjP4de6AIStpgyyWRt)
-![Marion|Miko](https://drive.google.com/open?id=1-7eDPnSDl9slL16uTP1igWezJA9O8eXP)
-![Marion|Miko](https://drive.google.com/open?id=1PQh54ftSuppotqNt585HrXbG9xT14afM)
-![Marion|Miko](https://drive.google.com/open?id=1LYtLqb9pTF2KuTG0i9JabsCexGHWwHgf)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d6KWXUAA41dR.jpg)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d6JyWkAA6X2j.jpg)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d6JQWAAIxJkl.jpg)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d6KBWsAAr3L6.jpg)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d9PdX4AIXkKW.jpg)
+![Marion|Miko](https://pbs.twimg.com/media/DX3d9QEW0AE2H-U.jpg)
 
 ### Marion & Sho Ending
 
 * **Ending 32**
 
+With Sho the type of ending is similar to Tengai's because Ash appears and tries to "rescue" Marion from him and ends up beating him and returning home with her.
+
+![Marion|Sho](https://pbs.twimg.com/media/DX3dxY_XkAEzR-J.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3dxaOWkAA5dm3.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3dxZFWAAE_EAV.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3dxYAW4AAwSXj.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3d0dAWkAIhYzv.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3d0cjWkAAaG0V.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3d0dVXcAU92lG.jpg)
+![Marion|Sho](https://pbs.twimg.com/media/DX3d0evXUAAexyH.jpg)
+
 ### Marion & Junis Ending
 
 * **Ending 33**
 
-### Marion & Katana
+This ending is different because when Ash comes to rescue Marion he falls in love with Junis because he observes that she is "better" than his beloved Marion, ending up with Ash taking Junis with him.
+
+![Marion|Junis](https://pbs.twimg.com/media/DX3eTp-W4AEf6JR.jpg)
+![Marion|Junis](https://pbs.twimg.com/media/DX3eTsQWAAEq-Bg.jpg)
+![Marion|Junis](https://pbs.twimg.com/media/DX3eTpuWAAADUqm.jpg)
+![Marion|Junis](https://pbs.twimg.com/media/DX3eTqiXkAEK1ux.jpg)
+![Marion|Junis](https://pbs.twimg.com/media/DX3eYRpW0AEQgZm.jpg)
+![Marion|Junis](https://pbs.twimg.com/media/DX3eYQ0XcAAOVsH.jpg)
+
+### Marion & Katana Ending
 
 * **Ending 34**
 
+Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash coming to rescue Marion, beating Katana up and taking her home with him.
 
+![Marion|Katana](https://pbs.twimg.com/media/DX3eDLUWkAAGDc-.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eDVrW0AA0Igw.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eDKaX0AArMOT.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eDVuWAAAs1I3.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eHvlW0AE4Hxu.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eHwFX0AAthXg.jpg)
+![Marion|Katana](https://pbs.twimg.com/media/DX3eHweW4AAexqH.jpg)
 
 # Analysis of each level
 # Gameplay
