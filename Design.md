@@ -632,113 +632,112 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 ### Budhist Temple's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| Green ship | 0 | 0 | 0 |
-| Red ship | 0 | 0 | 0 |
-| Demon wheel | 0 | 0 | 0 |
-| Demon peg-top | 0 | 0 | 0 |
-| Pagoda | 0 | 0 | 0 |
-| Demon cannontank | 0 | 0 | 0 | 
-| Wolf's float | 0 | 0 | 0 |
-| BOSS: DEVIL'S FACE| 0 | 0 | 0 | 
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 |
+| 0 | Demon wheel | 0 | 0 | 0 |
+| 0 | Demon peg-top | 0 | 0 | 0 |
+| 0 | Pagoda | 0 | 0 | 0 |
+| 0 | Demon cannontank | 0 | 0 | 0 | 
+| 0 | Wolf's float | 0 | 0 | 0 |
+| 0 | BOSS: DEVIL'S FACE| 0 | 0 | 0 | 
 
 ### Sea's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| Red ship | 0 | 0 | 0 |
-| Green ship | 0 | 0 | 0 |
-| Green rooster ship | 0 | 0 | 0 |
-| Samurai cannonmen | 0 | 0 | 0 |
-| Oriental genie | 0 | 0 | 0 |
-| Robot Fish | 0 | 0 | 0 | 
-| BOSS: TURTLETANK | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | 0 | 0 | 0 |
+| 0 | Green ship | 0 | 0 | 0 |
+| 0 | Green rooster ship | 0 | 0 | 0 |
+| 0 | Samurai cannonmen | 0 | 0 | 0 |
+| 0 | Oriental genie | 0 | 0 | 0 |
+| 0 | Robot Fish | 0 | 0 | 0 | 
+| 0 | BOSS: TURTLETANK | 0 | 0 | 0 |
 
 ### Forest's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| Green ship | 0 | 0 | 0 |
-| Velociraptor robot | 0 | 0 | 0 |
-| Ninja | 0 | 0 | 0 |
-| Big Pagoda | 0 | 0 | 0 |
-| Red seed | 0 | 0 | 0 |
-| Worm | 0 | 0 | 0 | 
-| Earthworm tank | 0 | 0 | 0 |
-| BOSS: QUEEN BEE| 0 | 0 | 0 | 
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | Green ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9a369b6dad29966d217d0264ca131d78/velociraptor_robot.PNG" width="150">  | Velociraptor robot | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b6b747c06bc690bdf226d929bfc4463a/ninja.PNG" width="150"> | Ninja | 0 | 0 | 0 |
+| 0 | Big Pagoda | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8eaee48273b95ce249c356c3f807a318/red_seed.PNG" width="150"> | Red seed | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6d8824f4014c3653efb775403ba2092a/worm.PNG" width="150"> | Worm | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3775633fd93cae2d53a9e6218ff6b8bb/earthworm_tank.PNG" width="150"> | Earthworm tank | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/11c93c0ddf0f76dcd2e56afa635b3ca2/queen_bee.PNG" width="150"> | BOSS: QUEEN BEE| 0 | 0 | 0 | 
 
 ### Air's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| Double dagger drone | 0 | 0 | 0 |
-| Bee dron | 0 | 0 | 0 |
-| Samurai archer | 0 | 0 | 0 |
-| Death's ship | 0 | 0 | 0 |
-| Balloon | 0 | 0 | 0 |
-| Crystal Gunner | 0 | 0 | 0 | 
-| BOSS: FLYING LIONBOT | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | Double dagger drone | 0 | 0 | 0 |
+| 0 | Bee dron | 0 | 0 | 0 |
+| 0 | Samurai archer | 0 | 0 | 0 |
+| 0 | Death's ship | 0 | 0 | 0 |
+| 0 | Balloon | 0 | 0 | 0 |
+| 0 | Crystal Gunner | 0 | 0 | 0 | 
+| 0 | BOSS: FLYING LIONBOT | 0 | 0 | 0 |
 
 ### Feudal Town's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 | 0 |
 
 ### Feudal Castle's Stage
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 | 0 |
 
 ### "Break Through The Front Gate" Route
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 | 0 |
 
 ### "The Secret Passage At The Bottom" Route
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 | 0 |
 
 ### Mid-Bosses
 
-| Name | Description | Score | Item |
-|----|-----| ---- | ---- | 
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 |
+| Image | Name | Description | Score | Item |
+|----|-----| ---- | ---- | ---- |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 0 | 0 | 0 | 0 | 
+| 0 | 0 | 0 | 0 | 0 |
 
 
 # Gameplay
