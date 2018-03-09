@@ -118,6 +118,8 @@ _Mobile gameplay_
 
 * **Hardware** 
 
+The hardware used on this game are four:
+
         Arcade machines
         Sega Saturn
         PlayStation 2
