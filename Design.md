@@ -648,12 +648,12 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | 0 | 0 | 0 |
-| 0 | Green ship | 0 | 0 | 0 |
-| 0 | Green rooster ship | 0 | 0 | 0 |
-| 0 | Samurai cannonmen | 0 | 0 | 0 |
-| 0 | Oriental genie | 0 | 0 | 0 |
-| 0 | Robot Fish | 0 | 0 | 0 | 
-| 0 | BOSS: TURTLETANK | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e6b87793e4c398c37fff3021819599c5/green_rooster_ship.PNG" width="150"> | Golden Green ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6683c6a959be45d31eda8e1faa6b8e94/oriental_genie.PNG" width="150"> | Oriental genie | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/4d89385299dd923c7f8dcf3a0b210bf1/robot_fish.PNG" width="150"> | Robot Fish | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2aba15ec1b42a43fda62d8406cce00a8/turtle_tank.PNG" width="150"> | BOSS: TURTLETANK | 0 | 0 | 0 |
 
 ### Forest's Stage
 
@@ -671,13 +671,13 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
-| 0 | Double dagger drone | 0 | 0 | 0 |
-| 0 | Bee dron | 0 | 0 | 0 |
-| 0 | Samurai archer | 0 | 0 | 0 |
-| 0 | Death's ship | 0 | 0 | 0 |
-| 0 | Balloon | 0 | 0 | 0 |
-| 0 | Crystal Gunner | 0 | 0 | 0 | 
-| 0 | BOSS: FLYING LIONBOT | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/505502eb60dbe513f0ae511b7c4b8a2c/eagle_drone.PNG" width="150"> | Eagle dron | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e31168b1e9cef2920390ee30d73f58c7/samurai_archer.PNG" width="150"> | Samurai archer | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3767a99d3cee1af98a92c15c4ba5e805/skull_ship.PNG" width="150"> | Death's ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f81cd2c7ed9c841f51b9cbbb3156a996/doom.bmp" width="150"> | Balloon | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b251e5ee97dc9490ea074f5bc70a6e97/blue_mineral.PNG" width="150"> | Crystal Gun | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8ba73dc2c87c442ca98ca70d58e847c2/fliying_lionbot.PNG" width="150"> | BOSS: FLYING LIONBOT | 0 | 0 | 0 |
 
 ### Feudal Town's Stage
 
