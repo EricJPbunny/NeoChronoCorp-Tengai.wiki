@@ -459,6 +459,8 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 
 * **Ending 25**
 
+Junis and Miko will begin a story together when they finish saving the hostages and finding out that Junis's sister wasn't one of the hostages. They will  begin an "interesting" new story together.
+
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis1.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis2.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis3.png)
@@ -469,6 +471,8 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 ### Sho & Miko Ending
 
 * **Ending 26**
+
+Miko and Sho will end the story and Miko will decide that she and Sho are about to start a journey to gain knowledge together. 
 
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho1.png)
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho2.png)
@@ -486,6 +490,8 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 
 * **Ending 27**
 
+Junis will try to comfort Sho telling him she can be his mother if he wants it, and Sho doesn't hesitate a second and tells her to take a bath with him as she is his new mom.
+
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis1.png)
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis2.png)
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis3.png)
@@ -502,6 +508,8 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 
 * **Ending 28**
 
+Sho's amster Ayin will die in his arms, but his memory will alwas rest in Sho's heart.
+
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin1.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin2.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin3.png)
@@ -512,6 +520,8 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 ### Ayin & Tengai Ending
 
 * **Ending 29**
+
+They both together will begin a new journey with 20,000 brave soldiers and conquer the 7 continents, but that's another story...
 
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin1.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin2.png)
