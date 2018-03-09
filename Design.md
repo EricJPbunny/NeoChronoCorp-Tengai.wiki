@@ -683,13 +683,17 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Item |
 |----|-----| ---- | ---- | ---- |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/48273c86b24386612306d53a7ce8a83f/wizard.PNG" width="150"> | Wizard | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2de13b7238008b1848d4d8d88c925d5e/enemy.PNG" width="150"> | Green armored enemy | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d6c0f2e41da3bdacf9249ca485c5684b/enemy2.PNG" width="150"> | Red armored enemy | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e58d3cf751c01e265051728a2c26d7e0/big_ninja.PNG" width="150"> | Big ninja | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/ccc699b962b72f4ee5bf4b0347da5a44/armored_enemy.PNG" width="150"> | Big armored enemy | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/717ba9d31c3579813a66296233473fd8/broken_armored_enemy.bmp" width="150"> | Big destroyed armored enemy | 0 | 0 | 0 |
 
 ### Feudal Castle's Stage
 
