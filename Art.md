@@ -180,17 +180,45 @@ Tengai art mood is a combination between steampunk technology, traditional japan
 
 # Sprites
 # Level Art
-1. Four First Random Levels
-1.1 Sea Level
-1.2 Temple
-1.3
-1.4 No se quin es
-2. Mid-Bosses
-2.1 Castle Entry
-2.2 Temple Entry
-3. Final Decision
-3.1 Go Through Bla bla
-3.2 Go Through the Bottom Secret Passage
+## 1. Four First Random Levels
+ The first three levels, that need to be completed by the player to succeed, are chosen randomly from among 4 levels in total.
+### 1.1 Water Level
+ This level takes place above over and underwater with fish-like enemies.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/be2ec25c6c9da175236dd59bbeea5929/Level_Sea.png)
+### 1.2 Cave temple Level
+This level takes place inside a temple... Inside a cave!
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ed88bf38d5725e3a83621f387c34feb7/level_cave_temple.png)
+### 1.3 Woods Level
+This level's placed on a forest with trees and Japanese architecture. There are hidden shinobi's ready to strike.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ca288a132e9d81fabf0f6d4a4b255657/Level_woods_real.png)
+### 1.4 Air Level
+This whole level is played on the air, and is themed with flying ships and mechas.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a33f96ea3c6650697984c10a2040419e/Level_air.png)
+## 2. Mid-Bosses
+
+### 2.1 Castle Entry
+After completing the first 3 levels, the player faces again each and every boss that was beaten before... and their leader. 
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/584642ea3d39707eb586045c0842046a/Front_gate_lvl_1.png)
+### 2.2 Temple Entry
+After fighting with some bosses the player has to get through the temple to enter the castle.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/315cd1c1f782c656392ddf2954dc6042/Front_gate_lvl_2.png)
+## 3. Final Decision
+When arriving the castle the player faces the decision of which path to take: Through the front gate or through the hidden passage.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/8b46846d8f04d4dd0063e872e83ec0ba/select_level.png)
+## Through the front Gate
+### 3.1.1 First stage
+The player gets through the castle facing different enemies.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/584642ea3d39707eb586045c0842046a/Front_gate_lvl_1.png)
+### 3.1.2 Final level
+It's the final level, with stronger enemies and the final boss.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/315cd1c1f782c656392ddf2954dc6042/Front_gate_lvl_2.png)
+## Through the Bottom Secret Passage
+### 3.2.1 First basement
+In the first basement the player has to get through an army of enemies and some bosses.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/4f56fd1da545d2ff68dfea02c29c316f/backdoor.png)
+### 3.2.2 Final level
+The final level through the basement leads to the same final boss, but through a different path.
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/6f696c52db88c6bc2ac1b4c06b805101/final_1.png)
 # References
 
 [Review Tengai](http://www.gatobizarro.cl/2014/11/sengoku-blade-review.html) 
