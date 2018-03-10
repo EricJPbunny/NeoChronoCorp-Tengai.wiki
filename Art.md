@@ -6,7 +6,8 @@
 
 
 ## Art Mood
-Tengai art mood is a combination between steampunk technology, traditional japanese religion and ancient magic. The whole stage is set in a futuristic sci-fi feudal Japan. Tengai also has an humoristic humour, as we can observe in Ayin's concept art or in some endings. This
+Tengai art mood is a combination between steampunk technology, traditional japanese religion and ancient magic. The whole stage is set in a futuristic sci-fi feudal Japan. Tengai also has a humoristic setup, as we can observe in Ayin's concept art or in some endings. This blend is reflected in the art-style, which is filled up with mechas, monks and priestesses. The art mood pretends to drive the player to seriousness, although the general mood of the game remains the same. The plotline is very basic and revolves around the "saving the distressed damsel" troupe.
+
 
 ## Concept Art
 1.1 [Artwork](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art#artwork)
