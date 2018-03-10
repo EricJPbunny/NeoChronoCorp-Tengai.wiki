@@ -180,6 +180,17 @@ Tengai art mood is a combination between steampunk technology, traditional japan
 
 # Sprites
 # Level Art
+1. Four First Random Levels
+1.1 Sea Level
+1.2 Temple
+1.3
+1.4 No se quin es
+2. Mid-Bosses
+2.1 Castle Entry
+2.2 Temple Entry
+3. Final Decision
+3.1 Go Through Bla bla
+3.2 Go Through the Bottom Secret Passage
 # References
 
 [Review Tengai](http://www.gatobizarro.cl/2014/11/sengoku-blade-review.html) 
