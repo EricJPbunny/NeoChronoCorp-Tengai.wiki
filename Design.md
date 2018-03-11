@@ -819,8 +819,8 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/222765e252465e2c8dd10fee54cac249/finalbd3.PNG" width="150"> | orange ship | Enemy with low health that shots small bullets and charge against the player | 1.000 | hit | none |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8fb251bd84495fa7870e591654390fc5/finalbd.PNG" width="150">  | Drill priest | Enemy with medium health that shots small bullets | 3.000 | hit | none |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/0184739c56472194abfaab9996b31574/finalbd2.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE | High health, small, medium and big bullet waves | 10.000 | hit | power-up/bomb |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/383d1d86f07fc6587ab97d2558dc42fb/finalbd4.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE and phase (Godzilla) | This paraside converts to a monster who splits a lot of bullets burst and has hight health. | 30.000 | hit | power-up/bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/0184739c56472194abfaab9996b31574/finalbd2.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE | Enemy with high health and shots small, medium and big bullet | 10.000 | hit | power-up/bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/383d1d86f07fc6587ab97d2558dc42fb/finalbd4.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE (2nd phase Godzilla) | The parasite converts to Godzilla that has high health and splits a lot of bullets burst.. | 30.000 | hit | power-up/bomb |
 
 
 ### Mid-Bosses
