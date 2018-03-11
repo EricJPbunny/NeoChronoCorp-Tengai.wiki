@@ -815,6 +815,113 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 Sega Saturn version has an option where the player can choose the difficulty between 1 and 7. Once the player has completed all levels at first loop, when he goes to second loop, enemy patterns and behaviour are more complicated as their movement and bullet shoot is more complicated to avoid.
 
 # Gameplay
+
+### Miko
+Miko fires ofudas at the enemies. When she takes a power up upgrade, Basaro appears and help her by shooting spiritual balls or a spin wheel / an egg bomb when the shoot is charged, which explodes once it collides with the enemies. When Miko uses the bomb attack, a huge sphere with lightnings and Kanjis appears.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/61b1df6e867cd05d730cc3afdf2708b1/Koyori_NormalAttack.gif" width="500">
+
+> Miko's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/61d820c181f1299d8eb5223ddd75b1ae/Koyori_Charged.gif" width="500">
+
+> Miko's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/f5ae16f50ae361b269bc5a7180bbba71/Koyori_Ulti.gif" width="500">
+
+> Miko's bomb attack
+
+### Tengai
+Tengai fires rosaries at his enemies. If a power-up is taken, an eagle appears and it helps him to defeat them. When the player charges the attack, the eagle becomes in a sort of phoenix. Tengai's ultimate attack is a combination of kanji shoots.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/fba912306f44563735084e6d827dca95/Tengai_NormalAttack.gif" width="500">
+
+> Tengai's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/5287f0e096738041f27b107a98b21191/Tengai_Charged.gif" width="500">
+
+> Tengai's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/1873e0e87886ac213870af94bb5c4510/Tengai_Ulti.gif" width="500">
+
+> Tengai's bomb attack
+
+### Katana
+Katana fires green lasers against enemies. When it takes a power up, it will obtain one spear for every power up. When it charges the shoot, it will shoot the spears that will blend making its attack more powerful. When it uses its bomb attack, it will fill the screen with lightnings.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/be259af6a8f8c0748c8bc3847c4a8ec4/Katana_Attack.gif" width="500">
+
+> Katana's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/c8676002e5f3bd5f980d7fbfa103f8bc/Katana_Charged.gif" width="500">
+
+> Katana's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/61b1df6e867cd05d730cc3afdf2708b1/Koyori_NormalAttack.gif" width="500">
+
+> Katana's bomb attack
+
+### Sho
+Sho fires swords in order to defeat the enemies. Once he takes a power up, a magic mirror with the image of his beloved appears. When charged, the mirrors throw beams for a short time. The bomb attack is a hail of massive swords against its enemies.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/30f9d761b611db3fcf57fa30b3aaca50/Sho_Attack.gif" width="500">
+
+> Sho's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/37cd2a6a3283022d650a25ea03c7f79c/Sho_Charged.gif" width="500">
+
+> Sho's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/090419d329c57b43ce94464226324765/Sho_Ulti.gif" width="500">
+
+> Sho's bomb attack
+
+### Junis
+Junis fires kunais, while his lemur Socrates shoots shurikens. Once the player gets one power up, Socrates appears and help Junis to defeat enemies. If the player has collected all the power ups, Socrates shoots in all the four diagonals, while Junis will shoot forward in three directions. Her charged attack is Socrates throwing fire. The bomb attack is a cinematic sakura blossom storm where she shows her underpants.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/a4e0f3d943f087cc006a7b52c918eb39/Junis_Attack.gif" width="500">
+
+> Junis' normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5aa47b190422efe1dcfaeab5/0eea7c708bbe2b8170147f091d8c8404/Junis_Charged.gif" width="500">
+
+> Junis' charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/81a136adedd7a6a34e486b5b1af7e6fe/Junis_Ulti.gif" width="500">
+
+> Junis' bomb attack
+
+### Ayin
+Ayin fires green arrows. When he takes a power up, a sword, which shoots energy waves, will appear behind him. Ayin's charged shot is a sword attack. The bomb attack will throw four swordsmen.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/5e2542d028cae47a735ec925a2bdabca/Ayin_Attack.gif" width="500">
+
+> Ayin's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/e09b110ce61d10ea565331256f8e695f/Ayin_Charged.gif" width="500">
+
+> Ayin's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/778a4bb19a5894dcfe7f4dc7b4c768dc/Ayin_Ulti.gif" width="500">
+
+> Ayin's bomb attack
+
+### Marion
+
+Marion fires blue magic laser. When she takes one power up, Pomme-Pomme will appear. Her bunny shots magic stars which goes to the enemies. If the player charges Marion's attack, she will throw her familiar Pomme-Pomme into the enemies. Marion's bomb attack is rainbows going in eight directions.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/650d86e99d42d9e48672825dd8559805/Marion_Attack.gif" width="500">
+
+> Marion's normal attack
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/08110dac6b788f8946a57e96755223bd/ezgif.com-resize.gif" width="500">
+
+> Marion's charged shot
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6ae58a548a73146cd11/7bac2cd741f644352aecb41e6cc4116c/Marion_Ulti.gif" width="500">
+
+> Marion's bomb attack
+
 # Controls
 
 # References
