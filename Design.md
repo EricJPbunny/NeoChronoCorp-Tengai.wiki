@@ -127,6 +127,8 @@ In the second ending with Miko you will defeat the monster being an alternative 
 ![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute7.png)
 ![Miko E2](http://www.vgmuseum.com/end/arcade/c/tengmiko-bottomroute8.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Tengai's Endings
 
 * **Ending 3**
@@ -147,6 +149,8 @@ If you choose to go through **The Secret Passage At The Bottom** route, Tengai w
 ![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute2.png) 
 ![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute3.png) 
 ![Tengai E2](http://www.vgmuseum.com/end/arcade/c/tengtengai-bottomroute4.png) 
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Junis' Endings
 
@@ -177,6 +181,8 @@ If you choose to enter The Secret Passage At The Bottom in the final stage with 
 ![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute9.png)
 ![Junis E2](http://www.vgmuseum.com/end/arcade/c/tengjunis-bottomroute10.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Katana's Endings
 
 * **Ending 7**
@@ -202,6 +208,8 @@ If you take the alternative route Katana will find her real body and she will be
 ![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom5.png)
 ![Katana E2](http://www.vgmuseum.com/end/arcade/c/tengkatana-bottom6.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Sho's Endings
 
 * **Ending 9**
@@ -226,6 +234,8 @@ If you choose to go through **The Secret Passage At The Bottom** Sho will get hi
 ![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute2.png)
 ![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute3.png)
 ![Sho E2](http://www.vgmuseum.com/end/arcade/c/tengsho-bottomroute4.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Ayin's Endings
 
@@ -255,6 +265,8 @@ If you enter **The Secret Passage at the Bottom**, the ending will be slightly d
 ![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute6.png) 
 ![Ayin E2](http://www.vgmuseum.com/end/arcade/c/tengayin-bottomroute7.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Marion's Endings
 
 * **Ending 13**
@@ -268,6 +280,8 @@ In this ending with the secret character Marion, after defeat the Villian, the k
 <img src="https://pbs.twimg.com/media/DXzXkq8WkAAF95X.jpg" width=300>
 <img src="https://pbs.twimg.com/media/DXzXkq1XkAUtbXG.jpg" width=300>
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Bad Ending
 
 * **Ending 14**
@@ -278,6 +292,7 @@ Upon losing, all characters will have the same bad ending where the world will h
 ![Bad Ending](http://www.vgmuseum.com/end/arcade/c/tengaibad-2.png)
 ![Bad Ending](http://www.vgmuseum.com/end/arcade/c/tengaibad-3.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 **Team play endings**
 
@@ -301,6 +316,8 @@ In the cooperative ending with Miko and Ayin, Miko will cheat on Ayin and send h
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin10.png)
 ![Miko|Ayin](http://www.vgmuseum.com/end/arcade/c/tengmiko-ayin11.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Miko & Katana Ending
 
 * **Ending 16**
@@ -316,6 +333,8 @@ In the ending with Miko and Katana, as a winning gift Katana gives Miko the armo
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana7.png)
 ![Miko|Katana](http://www.vgmuseum.com/end/arcade/c/tengmiko-katana8.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Miko & Tengai Ending
 
 * **Ending 17**
@@ -330,6 +349,8 @@ The princess is dead and Tengai suggest to Miko that she disguise herself as the
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai6.png)
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai7.png)
 ![Miko|Tengai](http://www.vgmuseum.com/end/arcade/c/tengmiko-tengai8.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Katana & Ayin Ending
 
@@ -347,6 +368,8 @@ Katana gets her body back and discusses with Ayin what she¡s going to do to get
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin8.png)
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin9.png)
 ![Katana|Ayin](http://www.vgmuseum.com/end/arcade/c/tengkatana-ayin10.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Katana & Yunis Ending
 
@@ -371,6 +394,8 @@ The story behind this team play ending is that Hagane (Katana) becomes human aga
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis16.png)
 ![Katana|Yunis](http://www.vgmuseum.com/end/arcade/c/tengkatana-junis17.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Katana & Sho
 
 * **Ending 20**
@@ -391,6 +416,8 @@ In this ending Katana gets back her body. Sho is surprised by the fact Katana is
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho12.png)
 ![Katana|Sho](http://www.vgmuseum.com/end/arcade/c/tengkatana-sho13.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Tengai & Katana Ending
 
 * **Ending 21**
@@ -409,6 +436,8 @@ In Tengai & Katana Ending, Tengai transfers Katana's soul into her body and he d
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana10.png)
 ![Tengai|Katana](http://www.vgmuseum.com/end/arcade/c/tengtengai-katana11.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Tengai & Sho Ending
 
 * **Ending 22**
@@ -422,6 +451,8 @@ Sho is sad because of his father's death. Tengai tries to cheer him up by taking
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho5.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho6.png)
 ![Tengai|Sho](http://www.vgmuseum.com/end/arcade/c/tengtengai-sho7.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Tengai & Junis Ending
 
@@ -439,6 +470,8 @@ Tengai advises Junis to quit being a ninja and to have an ordinary life. After t
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis8.png)
 ![Tengai|Junis](http://www.vgmuseum.com/end/arcade/c/tengtengai-junis9.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Junis & Ayin Ending
 
 * **Ending 24**
@@ -454,6 +487,7 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin7.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin8.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin9.png)
+
 
 ### Junis & Miko Ending
 
