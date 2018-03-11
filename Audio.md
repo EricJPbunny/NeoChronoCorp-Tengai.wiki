@@ -87,19 +87,19 @@ This music tracks sounds when the player is facing bosses and the final boss on 
 
 There are three tracks that can sound at the time of ending the game through any route (chosen randomly).
 
-|   Name | Time | Event | 
-| --- | ---| --- |
-| [Then.../And...](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |
-| ["A-Re-Yo"/That One](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2 |
-| [Woe/Sorrow too](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3  |
+|   Name | Time | Event | Screenshot |
+| --- | ---| --- |--- |
+| [Then.../And...](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/17_And_.ogg) | 0:57| Ending 1 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6274002cee8bd800af7/b241c6c59b27c4c3ad3f3872bc2e474f/tengtengai-katana11.png" width="500">|
+| ["A-Re-Yo"/That One](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/18_That_one.ogg)| 0:37| Ending 2|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6274002cee8bd800af7/69ecd9c336a77d738147dd4032b7de48/tengsho-toproute3.png" width="500">|
+| [Woe/Sorrow too](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/19_Woe.ogg) | 1:25| Ending 3|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6274002cee8bd800af7/6cf86ad856e4f51116edc7cc11c14037/tengsho-junis11.png" width="500">|
 
 ### Score ranking
 
 The last music track sounds when you have finished the playing session and ranking screen is showing.
 
-|   Name | Time | Event | 
-| --- | ---| --- |
-| [The king is evil too](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |
+|   Name | Time | Event | Screenshot |
+| --- | ---| --- |--- |
+| [The king is evil too](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/20_The_king_is_evil_too.ogg) | 0:44 | High score |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8aa739812ceaf99738b9db/06ce405772d02dfe9288903c7eb5ad0f/frd.PNG" width="500">|
 
 All music tracks are in **ogg** format.
 
