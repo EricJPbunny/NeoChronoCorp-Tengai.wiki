@@ -808,6 +808,21 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2535217dbea1e550f37f36630fe02250/bd1.PNG" width="150"> | BOSS: BUDDHIST SCULTURE(2nd phase) | Enemy with high health that shots small and fast bullets and spawns one eye monsters that shot one single bullet | 20.000 | hit | bomb/power-ups |
 
 
+### Sanctuary Stage (FINAL STAGE)
+
+| Image | Name | Description | Score | Type | Item |
+|----|-----| ---- | ---- | ---- | ---- |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150">  | Red cannoner hornmen | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="120"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="120">  | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e31168b1e9cef2920390ee30d73f58c7/samurai_archer.PNG" width="120"> | Samurai archer | Enemy that shots medium bullets | 1.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/222765e252465e2c8dd10fee54cac249/finalbd3.PNG" width="150"> | orange ship | Enemy with low health that shots small bullets and charge against the player | 1.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8fb251bd84495fa7870e591654390fc5/finalbd.PNG" width="150">  | Drill priest | Enemy with medium health that shots small bullets | 3.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/0184739c56472194abfaab9996b31574/finalbd2.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE | High health, small, medium and big bullet waves | 10.000 | hit | power-up/bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/383d1d86f07fc6587ab97d2558dc42fb/finalbd4.PNG" width="150">  | FINAL BOSS: ALIEN PARASITE and phase (Godzilla) | This paraside converts to a monster who splits a lot of bullets burst and has hight health. | 30.000 | hit | power-up/bomb |
+
+
 ### Mid-Bosses
 
 | Image | Name | Description | Score | Type | Item |
