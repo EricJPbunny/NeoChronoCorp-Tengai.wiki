@@ -5,6 +5,7 @@ You can check all the UI Sprites [here]().
 3. [In Game](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/UI#in-game)
 4. [Short Cinematics](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/UI#short-cinematics)
 5. [Game Over & Scores](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/UI#game-over--scores)
+6. [Game Completed & End](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/UI#game-completed--end)
 
 
 The game starts with Psikyo logo, the game developer of Tengai Saga. After the introduction, a demo video starts showing the story plot, where princess Kuzu sends the message to our heroes. Koyori receives the message and then appears gameplay and the characters.
