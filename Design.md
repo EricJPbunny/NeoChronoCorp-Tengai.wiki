@@ -770,13 +770,14 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 | 
-| 0 | 0 | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="100"> | Green ship | 0 | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="100">  | Red ship | 0 | 400 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="100">  | Red cannoner hornmen | 0 | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/a3e98b94435ef28fdf4828e3cbbb85d4/bd5.bmp" width="100">  | Green katana | 0 | 2.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/837f1bc1681b699d53ec7b4fc9137b19/good1.bmp" width="100">  | Bull | 0 | 4.000 | hit | coins |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/172907f43a81d06ef381b285e644e955/good2.bmp" width="100">  | BOSS: GIANT SAMURAI BOT | 0 | 8.000 | hit | power-ups | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/5600d62a06f1b8548cabbba304b47c6d/good3.bmp" width="100">  | BOSS: GIANT SAMURAI BOT(2nd phase) | 0 | 10.000 | hit | power-ups |
+
 
 ### "The Secret Passage At The Bottom" Route
 
