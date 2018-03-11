@@ -25,6 +25,8 @@ Tengai is horizontal-scrolling shoot'em up game released in Japanese arcades in 
 **_Q&A_**: Pol Recasens
 * GitHub: [PolRecasensSarra](https://github.com/PolRecasensSarra)
 
+![Group Image](https://i.pinimg.com/originals/f0/f0/d9/f0f0d932d6e39c7af5aa305cbd8da735.gif)
+
 ![Group Image](https://scontent-mad1-1.cdninstagram.com/vp/d6680a83600b944d8208c46715fe580e/5B1F24E6/t51.2885-15/s320x320/e35/c0.135.1080.1080/27576654_1822880194403441_3632502387689652224_n.jpg)
 ## Index
 * **[Art](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Art)** 
