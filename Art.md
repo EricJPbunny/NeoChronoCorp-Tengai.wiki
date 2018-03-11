@@ -183,40 +183,66 @@ You can find all the sprites and resources on our repository, [here](https://git
 
 # Level Art
 ## 1. Four First Random Levels
- The first three levels, that need to be completed by the player to succeed, are chosen randomly from among 4 levels in total.
-Additionally, the 3rd level that we face will be one of the 4 but modified to look like afternoon.
+
+The first three levels of Tengai are random levels. When we chose a character, the system selects three of the four possible levels randomly. Those three levels are distributed in a messy manner. The art used on this three stages keeps away from the game’s plotline.
+In summary, during the game, we will play only three of the four levels chosen randomly.
+These four levels can be different because the background color can change. You can play the level while is the day or play it while is the afternoon. These difference can be recognised by the colour of the background (when it’s afternoon the background colour turns into a red hue). It may be the case that anyone of them change the background color.
+Most levels are different because they have a environmental thematic with details.
+
 
 <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/1c0ea85182364940ce127b23b281a885/time_change_level.png" width="350">
 
 ### 1.1 Water Level
- This level takes place above over and underwater with fish-like enemies.
+
+ The mainly colour is the blue. It represents the sea. The different saturation and hue give a sensation of profundity. 
+The enemies colours are warm, like orange, to create a tonal contrast and help the player to pay attention to them. 
+As much as the player dives to the bottom of the sea, the enemies’ colour changes to different tones of grey becoming every time more coldness and appearing more steampunk machine enemies
+It helps the player to understand that the difficulty of the level is increasing.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/be2ec25c6c9da175236dd59bbeea5929/Level_Sea.png)
 ### 1.2 Cave temple Level
-This level takes place inside a temple... Inside a cave!
+
+The temple’s stage symbolizes the traditional architecture building and culture. This architecture is from feudal Japan’s era. The colours used in this level are, mainly, the brown and grey to represent this type of architecture.
+The colour of the enemies are red and orange to represent the hell, because the stage’s boss is the devil. In the last stage of this level, the player enters to a hell area, and the colours used makes you situate the level as a hell level.
+
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ed88bf38d5725e3a83621f387c34feb7/level_cave_temple.png)
 ### 1.3 Woods Level
-This level's placed on a forest with trees and Japanese architecture. There are hidden shinobi's ready to strike.
+In the forest stage, the
+ background is composed by different colors as brown(trees), green with different tones to give profundity to the level(grass), blue and grey (sky and forest) that give profundity.
+This level has a typical thematic from Japan, like temples and traditional architecture at the beginning of the level.
+
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ca288a132e9d81fabf0f6d4a4b255657/Level_woods_real.png)
 ### 1.4 Air Level
-This whole level is played on the air, and is themed with flying ships and mechas.
+
+First, the background colors of this level are green and grey. The green represents the forest and the grey represents the clouds. These colors has a low saturation and the enemies has a high saturation colour. This helps us visualize the enemies.
+Then, the player ascends and cross the clouds. The background colours increase in saturation then.
+
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a33f96ea3c6650697984c10a2040419e/Level_air.png)
 ## 2. Mid-Bosses
 
 ### 2.1 Castle Entry
-After completing the first 3 levels, the player faces again each and every boss that was beaten before... and their leader. 
+
+This level is based on a traditional feudal Japanese town, with a great architecture. The colours used fit perfectly with the architecture of that time and the people clothing contrast with the buildings. 
+Once the player passed the city, he ascends and we can see the dusk and the moon become the main protagonist of the background, giving a good contrast.
+After that, the player faces four mid-bosses.
+ 
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png)
 ### 2.2 Temple Entry
-After fighting with some bosses the player has to get through the temple to enter the castle.
+
+When the gameplay starts, you start in the outside of a typical feudal Japanese castle. The background continues being feudal Japanese architecture like a big pagoda. The colour of the background now is black. It helps to remark the enemies and the protagonist.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2bf50d96cdb40a61439609915ce120cd/temple_entrance_castle_level.png)
 ## 3. Final Decision
 When arriving the castle the player faces the decision of which path to take: Through the front gate or through the hidden passage.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/8b46846d8f04d4dd0063e872e83ec0ba/select_level.png)
 ## Through the front Gate
 ### 3.1.1 First stage
-The player gets through the castle facing different enemies.
+
+In this level the player starts outside the castle and then the player enters inside a zone full of steampunk machines.
+The colours used are brown and grey.
+
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/584642ea3d39707eb586045c0842046a/Front_gate_lvl_1.png)
 ### 3.1.2 Final level
-It's the final level, with stronger enemies and the final boss.
+
+The level starts inside the castle. After defeating all enemies, the player faces the final boss. The boss is Sho’s father. During the fight, there is a plane change that ends up in a sky battle with the moon at the background.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/315cd1c1f782c656392ddf2954dc6042/Front_gate_lvl_2.png)
 ## Through the Bottom Secret Passage
 ### 3.2.1 First basement
