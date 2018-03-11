@@ -689,66 +689,67 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- | 
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 100 | No hit | none |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red Ship | 0 | 400 | No hit | power-up |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f5ab116d55b453e33625fd18df740912/demon_wheel.bmp" width="150"> | Demon wheel | 0 | 200 | hit | none |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150">  | Demon | 0 | 2.500 | hit | coin |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9438753404ef3c085aac2315f428e560/pagoda.bmp" width="150"> | Pagoda | 0 | 6.500 | hit | coin |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/465d622f9799a9cea5ed2abf2799a9ef/demon_cannontank.bmp" width="150"> | Cannontank demon | 0 | 14.600 | hit |  bomb/power-ups |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/53e517ffe2b5cda0f6fd6e56cd2866f2/wolf_s_float.bmp" width="150"> | Wolf | 0 | 10.000 | hit | power-up |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7141140401f1958db2f628f762cf86d3/demon_face.bmp" width="150"> | BOSS: DEVIL'S FACE| 0 | 30.000 | hit | bomb/power-up | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy you can kill with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red Ship | Easy enemy you can kill with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f5ab116d55b453e33625fd18df740912/demon_wheel.bmp" width="150"> | Demon wheel | Easy enemy that shot you a small bullet | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150">  | Demon | Enemy with high health that shots a small bullet | 2.500 | hit | coin |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9438753404ef3c085aac2315f428e560/pagoda.bmp" width="150"> | Pagoda | Enemy who shots you a small bullet | 6.500 | hit | coin |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/465d622f9799a9cea5ed2abf2799a9ef/demon_cannontank.bmp" width="150"> | Cannontank demon | Enemy with high health that shots missiles | 14.600 | hit |  bomb/power-ups |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/53e517ffe2b5cda0f6fd6e56cd2866f2/wolf_s_float.bmp" width="150"> | Wolf | When the wolf opens his mouth, he shots three bullets burst and small bullets | 10.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7141140401f1958db2f628f762cf86d3/demon_face.bmp" width="150"> | BOSS: DEVIL'S FACE| Big wheel that shots you two small bullets and fire wheels | 30.000 | hit | bomb/power-up | 
 
 ### Sea's Stage
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e6b87793e4c398c37fff3021819599c5/green_rooster_ship.PNG" width="150"> | Golden Green ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6683c6a959be45d31eda8e1faa6b8e94/oriental_genie.PNG" width="150"> | Oriental genie | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/4d89385299dd923c7f8dcf3a0b210bf1/robot_fish.PNG" width="150"> | Robot Fish | 0 | 0 | 0 |  0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2aba15ec1b42a43fda62d8406cce00a8/turtle_tank.PNG" width="150"> | BOSS: TURTLETANK | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e6b87793e4c398c37fff3021819599c5/green_rooster_ship.PNG" width="150"> | Golden Green ship | Easy enemy that can be defeated with one shot | 200 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | Enemy with high health that shots you a slow two bullets burst | 8.000 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6683c6a959be45d31eda8e1faa6b8e94/oriental_genie.PNG" width="150"> | Oriental genie | Difficult enemy who fly and shots you a lot of small bullets | 1.400 | hit | coin |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/4d89385299dd923c7f8dcf3a0b210bf1/robot_fish.PNG" width="150"> | Robot Fish | Easy enemy to defeat that's small and fast and attack the player | 200 | melee | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2aba15ec1b42a43fda62d8406cce00a8/turtle_tank.PNG" width="150"> | BOSS: TURTLETANK | Enemy with a very high health that shots missiles and small bullets thrown diagonally | 30.000 | hit | bomb/power-up |
 
 ### Forest's Stage
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9a369b6dad29966d217d0264ca131d78/velociraptor_robot.PNG" width="150">  | Velociraptor robot | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b6b747c06bc690bdf226d929bfc4463a/ninja.PNG" width="150"> | Ninja | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7c7fd72248b1d38cf5149b70dce9a895/big_pagoda.PNG" width="150"> | Big Pagoda | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8eaee48273b95ce249c356c3f807a318/red_seed.PNG" width="150"> | Red seed | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6d8824f4014c3653efb775403ba2092a/worm.PNG" width="150"> | Worm | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3775633fd93cae2d53a9e6218ff6b8bb/earthworm_tank.PNG" width="150"> | Earthworm tank | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/11c93c0ddf0f76dcd2e56afa635b3ca2/queen_bee.PNG" width="150"> | BOSS: QUEEN BEE| 0 | 0 | 0 | 0 | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship| Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9a369b6dad29966d217d0264ca131d78/velociraptor_robot.PNG" width="150">  | Velociraptor robot | Enemy that shots a small bullet | 400 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b6b747c06bc690bdf226d929bfc4463a/ninja.PNG" width="150"> | Ninja | Enemy that sometimes shots shurikens | 500 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7c7fd72248b1d38cf5149b70dce9a895/big_pagoda.PNG" width="150"> | Big Pagoda | Enemy with high health that shots bullets |10.000 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8eaee48273b95ce249c356c3f807a318/red_seed.PNG" width="150"> | Red seed | Enemy with low health who shots small bullets | 100 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6d8824f4014c3653efb775403ba2092a/worm.PNG" width="150"> | Worm | Enemy that shots single small shots | 4.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3775633fd93cae2d53a9e6218ff6b8bb/earthworm_tank.PNG" width="150"> | Earthworm tank | Enemy with a very high health that shots big, medium and small bullets | 20.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/11c93c0ddf0f76dcd2e56afa635b3ca2/queen_bee.PNG" width="150"> | BOSS: QUEEN BEE | Enemy with a very high health that shots big, medium and small bullets and spawn small drones  | 30.000 | hit | bomb/power-up | 
 
 ### Air's Stage
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/505502eb60dbe513f0ae511b7c4b8a2c/eagle_drone.PNG" width="150"> | Eagle dron | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e31168b1e9cef2920390ee30d73f58c7/samurai_archer.PNG" width="150"> | Samurai archer | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3767a99d3cee1af98a92c15c4ba5e805/skull_ship.PNG" width="150"> | Death's ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f81cd2c7ed9c841f51b9cbbb3156a996/doom.bmp" width="150"> | Balloon | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b251e5ee97dc9490ea074f5bc70a6e97/blue_mineral.PNG" width="150"> | Crystal Gun | 0 | 0 | 0 | 0 | 
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8ba73dc2c87c442ca98ca70d58e847c2/fliying_lionbot.PNG" width="150"> | BOSS: FLYING LIONBOT | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/505502eb60dbe513f0ae511b7c4b8a2c/eagle_drone.PNG" width="150"> | Eagle dron | Enemy with low healt that shots a single small bullet  | 400 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e31168b1e9cef2920390ee30d73f58c7/samurai_archer.PNG" width="150"> | Samurai archer | Enemy that shots medium bullets | 1.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/3767a99d3cee1af98a92c15c4ba5e805/skull_ship.PNG" width="150"> | Death's ship | Enemy with high health that shots big bullet and has turrets that shot small, medium and big bullets | 40.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/f81cd2c7ed9c841f51b9cbbb3156a996/doom.bmp" width="150"> | Robot dome | Medium health, shots small bullets | 1.500 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b251e5ee97dc9490ea074f5bc70a6e97/blue_mineral.PNG" width="150"> | Crystal Gun | Medium and small bullet shot | 2.000 | hit | bomb | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8ba73dc2c87c442ca98ca70d58e847c2/fliying_lionbot.PNG" width="150"> | BOSS: FLYING LIONBOT | Enemy with high health that shots medium and small bullets | 20.000 | hit | bomb/power-up |
 
 ### Feudal Town's Stage
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/48273c86b24386612306d53a7ce8a83f/wizard.PNG" width="150"> | Wizard | 0 | 0 | 0 | 0 | 
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2de13b7238008b1848d4d8d88c925d5e/enemy.PNG" width="150"> | Green armored enemy | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d6c0f2e41da3bdacf9249ca485c5684b/enemy2.PNG" width="150"> | Red armored enemy | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e58d3cf751c01e265051728a2c26d7e0/big_ninja.PNG" width="150"> | Big ninja | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/ccc699b962b72f4ee5bf4b0347da5a44/armored_enemy.PNG" width="150"> | Big armored enemy | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/717ba9d31c3579813a66296233473fd8/broken_armored_enemy.bmp" width="150"> | Big destroyed armored enemy | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | Enemy with high health that shots you a slow two bullets burst | 8.000 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/48273c86b24386612306d53a7ce8a83f/wizard.PNG" width="150"> | Wizard | Enemy with medium health. Small shots | 800 | hit | none | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2de13b7238008b1848d4d8d88c925d5e/enemy.PNG" width="150"> | Mini-boss: Green armored enemy | Enemy with high health that shots a lot of shurikens in all directions | 8.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d6c0f2e41da3bdacf9249ca485c5684b/enemy2.PNG" width="150"> | Mini-boss: Kaen | Enemy with high health that spawns red drones and shots small bullets | 20.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e58d3cf751c01e265051728a2c26d7e0/big_ninja.PNG" width="150"> | Mini-boss: Straw hat ninja | Enemy with high health that throws his hat and shurikens burst | 40.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/ccc699b962b72f4ee5bf4b0347da5a44/armored_enemy.PNG" width="150"> | BOSS: DEVIL'S MANE | Enemy with high health that punch you and shots small, medium and big bullets | 20.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/717ba9d31c3579813a66296233473fd8/broken_armored_enemy.bmp" width="150"> | BOSS: DEVIL'S MANE(2nd phase) | Enemy with high health that shots medium bullets and spawns towers that shots small bullets | 20.000 | hit | power-up |
 
 ### Feudal Castle's Stage
 
