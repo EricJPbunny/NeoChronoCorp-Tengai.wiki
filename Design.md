@@ -488,6 +488,7 @@ Junis asks Ayin how he can fly without a magical crystal device. He says that he
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin8.png)
 ![Junis|Ayin](http://www.vgmuseum.com/end/arcade/c/tengjunis-ayin9.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Junis & Miko Ending
 
@@ -501,6 +502,8 @@ Junis and Miko will begin a story together when they finish saving the hostages 
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis4.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis5.png)
 ![Junis|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-junis6.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Sho & Miko Ending
 
@@ -520,6 +523,8 @@ Miko and Sho will end the story and Miko will decide that both of the, are about
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho10.png)
 ![Sho|Miko](http://www.vgmuseum.com/end/arcade/c/tengmiko-sho11.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Sho & Junis Ending
 
 * **Ending 27**
@@ -538,6 +543,8 @@ Junis will try to comfort Sho telling him she can be his mother if he wants it, 
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis10.png)
 ![Sho|Junis](http://www.vgmuseum.com/end/arcade/c/tengsho-junis11.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Ayin & Sho Ending
 
 * **Ending 28**
@@ -550,6 +557,8 @@ Sho's master Ayin will die in his arms, but his memory will alwyas rest in Sho's
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin4.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin5.png)
 ![Ayin|Sho](http://www.vgmuseum.com/end/arcade/c/tengsho-ayin6.png)
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Ayin & Tengai Ending
 
@@ -568,6 +577,8 @@ They both together will begin a new journey with 20,000 brave soldiers and conqu
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin9.png)
 ![Ayin|Tengai](http://www.vgmuseum.com/end/arcade/c/tengtengai-ayin10.png)
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Marion & Tengai Ending
 
 * **Ending 30**
@@ -582,6 +593,8 @@ We observe Tengai blaming Marion because of her actions, suddenly Ash appears fr
 <img src="https://pbs.twimg.com/media/DX3dsAgW4AE4Nkr.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3dsBNXUAAfmkn.jpg" width="300">
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Marion & Miko Ending
 
 * **Ending 31**
@@ -594,6 +607,8 @@ The first image we see is Miko dressing-down Marion, after this Ash appears and 
 <img src="https://pbs.twimg.com/media/DX3d6KBWsAAr3L6.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3d9PdX4AIXkKW.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3d9QEW0AE2H-U.jpg" width="300">
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Marion & Sho Ending
 
@@ -610,6 +625,8 @@ With Sho the type of ending is similar to Tengai's because Ash appears and tries
 <img src="https://pbs.twimg.com/media/DX3d0dVXcAU92lG.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3d0evXUAAexyH.jpg" width="300">
 
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
+
 ### Marion & Junis Ending
 
 * **Ending 33**
@@ -622,6 +639,8 @@ This ending is different because when Ash comes to rescue Marion he falls in lov
 <img src="https://pbs.twimg.com/media/DX3eTqiXkAEK1ux.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3eYRpW0AEQgZm.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3eYQ0XcAAOVsH.jpg" width="300">
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 ### Marion & Katana Ending
 
@@ -636,6 +655,8 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 <img src="https://pbs.twimg.com/media/DX3eHvlW0AE4Hxu.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3eHwFX0AAthXg.jpg" width="300">
 <img src="https://pbs.twimg.com/media/DX3eHweW4AAexqH.jpg" width="300">
+
+[Return to endings](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/wiki/Design#endings)
 
 # Analysis of each level
 
@@ -736,7 +757,7 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | 0 | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | 0 | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | 0 | 0 | 0 | 0 |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150"> | Demon | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150"> | Demon | 0 | 0 | 0 | Coin |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | 0 | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7e445fc7d2fe0b8466dd46da2189669d/robot_hand.bmp" width="150"> | Robot hand | 0 | 0 | 0 | 0 |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | 0 | 0 | 0 | 0 |
@@ -780,6 +801,17 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 0 | 0 | 0 | 0 | 0 | 0 |
 
+## Items
+
+|Item|Name|Description|Bonus|
+|----|----|----|----|
+|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5aa47b190422efe1dcfaeab5/fadffe0a5988f3849a0119bc418e5d80/map.png" width="100">|Power Up|The Power Up upgrades character's shoot. The first one gives a companion to the player, which also shoot and help him/her defeating enemies. If the player has taken all the power ups, he/she will receive 4000 score points. |Upgrade shot / 4000|
+|![Bomb](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5aa47b190422efe1dcfaeab5/62dff0963e1651acf40f8abc4c119478/bomb.png)|Bomb|This power up gives to the player a bomb. Every time the player respawns he/she will receive two bombs. Bombs are the ultimate attack of the characters. |Bomb attack|
+|![Coin](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5aa47b190422efe1dcfaeab5/c8bce4ec746b46c308282932910852b2/coin.png)|Coin|The coin increases the player score if taken.|200/500/1000/2000|
+
+## Difficulty
+
+Sega Saturn version has an option where the player can choose the difficulty between 1 and 7. Once the player has completed all levels at first loop, when he goes to second loop, enemy patterns and behaviour are more complicated as their movement and bullet shoot is more complicated to avoid.
 
 # Gameplay
 # Controls
