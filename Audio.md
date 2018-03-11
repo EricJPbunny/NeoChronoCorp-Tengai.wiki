@@ -44,44 +44,44 @@ To extract all the audio we have used the program BridgeM1.  Thanks to all the o
 
 These two track songs sound at the beginning of the game.
 
-|   Name | Time | Event | 
-| --- | ---| --- |
-| [Gem of Hope/Jewels of Hope](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/262b5eb12e485a1956eef01e27ed309f/tengaij.png" width="500"> |
-| [Temptation/Invitation](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/02_Invitation.ogg) | 0:50| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2fd79c5e00f4f8b8ae0f4a534144ca25/2.PNG" width="500"> |
+|   Name | Time | Event | Screenshot| 
+| --- | ---| --- |--- |
+| [Gem of Hope/Jewels of Hope](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46|Title demo| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/262b5eb12e485a1956eef01e27ed309f/tengaij.png" width="500"> |
+| [Temptation/Invitation](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/02_Invitation.ogg) | 0:50|Character selection| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2fd79c5e00f4f8b8ae0f4a534144ca25/2.PNG" width="500"> |
 
 These music tracks are played on each corresponding level.
 
-|   Name | Time |  Screenshot |
-| --- | ---| --- |
-| [Dance of the Sky/ Sky Dance](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a33f96ea3c6650697984c10a2040419e/Level_air.png" width="500">|
-| [Somberness/Antique Fan](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/bdd33383eab753db90443093bc85fe51/gfs_7776_2_3.jpg" width="500">|
-| [A High Cedar/Tall Cedar](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ca288a132e9d81fabf0f6d4a4b255657/Level_woods_real.png" width="500">|
-| [Silence Breaker/Torn Silence](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/abe63d78d9ae04bd729d8cda9585db57/TENGAIJ--Sengoku_20Blade_20Sengoku_20Ace_20Episode_20II_20_20Tengai_Apr26_2022_55_36.png" width="500">|
-| [Orchestra practice](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png" width="500">|
-| [Gloomy Air/Heavy atmosphere](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2bf50d96cdb40a61439609915ce120cd/temple_entrance_castle_level.png" width="500">|
-| [CounterAttack](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28  |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/bdd9854e78bed3747ec62b4b7a2966f0/3.PNG" width="500">|
-| [Approach of Dawn](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a805dfbad1d1472e74e160a6bcd5f492/vds.PNG" width="500">|
-| [Trap](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/14_Trap.ogg) | 1:37 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/3af0dd3ba0957107710b33d97306dff8/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074647.png" width="500">|
-| [Signs of ruin](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a696490455e1b9ca65b4d8d571245b1d/nf.PNG" width="500">|
+|   Name | Time |Event |Screenshot |
+| --- | ---| --- |--- |
+| [Dance of the Sky/ Sky Dance](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30  |Clouds sea| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a33f96ea3c6650697984c10a2040419e/Level_air.png" width="500">|
+| [Somberness/Antique Fan](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 |Shrine| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/bdd33383eab753db90443093bc85fe51/gfs_7776_2_3.jpg" width="500">|
+| [A High Cedar/Tall Cedar](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56 |Forest|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ca288a132e9d81fabf0f6d4a4b255657/Level_woods_real.png" width="500">|
+| [Silence Breaker/Torn Silence](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 |Canyon|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/abe63d78d9ae04bd729d8cda9585db57/TENGAIJ--Sengoku_20Blade_20Sengoku_20Ace_20Episode_20II_20_20Tengai_Apr26_2022_55_36.png" width="500">|
+| [Orchestra practice](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22 |Castle Town|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png" width="500">|
+| [Gloomy Air/Heavy atmosphere](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56 |Outer Moat|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2bf50d96cdb40a61439609915ce120cd/temple_entrance_castle_level.png" width="500">|
+| [CounterAttack](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28  |Inside Castle|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/bdd9854e78bed3747ec62b4b7a2966f0/3.PNG" width="500">|
+| [Approach of Dawn](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54|Castle Tower| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a805dfbad1d1472e74e160a6bcd5f492/vds.PNG" width="500">|
+| [Trap](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/14_Trap.ogg) | 1:37 |Basement|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/3af0dd3ba0957107710b33d97306dff8/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074647.png" width="500">|
+| [Signs of ruin](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 |Hyakkirou|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a696490455e1b9ca65b4d8d571245b1d/nf.PNG" width="500">|
 
 
 ### Stage Clear
 
 This music track only sounds in Stage Clear Screen.
 
-|   Name | Time | Screenshot |
-| --- | ---| --- |
-| [Breakthrough](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/d8daf0c35a5d4cfff8c91afe14ac1c93/gfs_7776_2_14.jpg" width="500">|
+|   Name | Time | Event |Screenshot |
+| --- | ---| --- |--- |
+| [Breakthrough](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/05_Breakthrough.ogg) | 0:07 |Stage Clear|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/d8daf0c35a5d4cfff8c91afe14ac1c93/gfs_7776_2_14.jpg" width="500">|
 
 ### Bosses & Final Boss
 
 This music tracks sounds when the player is facing bosses and the final boss on the two different endings.
 
-|   Name | Time |  Screenshot |
-| --- | ---| --- |
-| ["De-A-E"/Dear](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/04_Dear.ogg) | 1:17 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2b794f24c4965a873f86582610cc5366/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074404.png" width="500">|
-| [Last Resort/Kakunaru Ueha](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/855cccf16e976ca64154fcffbc53dc97/17651.jpg.png" width="500">|
-| [Enlightenment/Nirvana](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Music/16_Nirvana.ogg) | 1:17| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/68f3f71a5bbefdb3ac4ff6e17f2878a8/imgf9e776fdzik1zj.jpg" width="500"> |
+|   Name | Time |  Event |Screenshot |
+| --- | ---| --- |--- |
+| ["De-A-E"/Dear](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/04_Dear.ogg) |1:17|Boss|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2b794f24c4965a873f86582610cc5366/Sengoku-Blade-Sengoku-Ace-Episode-II-Tengai-tengaij-Arcade-MAME-s44903-20160619074404.png" width="500">|
+| [Last Resort/Kakunaru Ueha](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/13_Kakunaru_Ueha.ogg) | 1:56|Final Boss 1| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/855cccf16e976ca64154fcffbc53dc97/17651.jpg.png" width="500">|
+| [Enlightenment/Nirvana](https://github.com/AlexandruC5/Project-1/blob/assets/Audio/OGG/Music/16_Nirvana.ogg) | 1:17| Final Boss 2|<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/68f3f71a5bbefdb3ac4ff6e17f2878a8/imgf9e776fdzik1zj.jpg" width="500">|
 
 ### Endings
 
