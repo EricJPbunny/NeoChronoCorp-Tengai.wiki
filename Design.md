@@ -741,7 +741,7 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 |----|-----| ---- | ---- | ---- | ---- |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner hornmen | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | Enemy with high health that shots you a slow two bullets burst | 8.000 | hit | bomb/coin |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/48273c86b24386612306d53a7ce8a83f/wizard.PNG" width="150"> | Wizard | Enemy with medium health. Small shots | 800 | hit | none | 
@@ -759,7 +759,7 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/012e1558ab9035fce9be24265dc071de/samurai_cannonmen.PNG" width="150"> | Samurai cannonmen | Enemy with high health that shots you a slow two bullets burst | 8.000 | hit | bomb/coin |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="150"> | Demon | Enemy with high health that shots a small bullet | 2.500 | hit | coin |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150"> | Red cannoner hornmen | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/7e445fc7d2fe0b8466dd46da2189669d/robot_hand.bmp" width="150"> | Robot hand | Enemy with high health that charge against the player and shots a burst of four bullets | 10.0000 | hit and melee | coin |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150"> | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d284ae691b0871668ee0df479b053288/shooting_tower.bmp" width="150"> | Shooting lamp post | Enemy with low health that's fast and sometimes shots slow bullets | 200 | hit | none |
@@ -770,26 +770,43 @@ Marion and Katana's ending is the same as Tengai and Sho's, it ends up with Ash 
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="100"> | Green ship | 0 | 100 | no hit | none |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="100">  | Red ship | 0 | 400 | hit | power-up |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="100">  | Red cannoner hornmen | 0 | 16.500 | hit | bomb |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/a3e98b94435ef28fdf4828e3cbbb85d4/bd5.bmp" width="100">  | Green katana | 0 | 2.000 | hit | none |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/837f1bc1681b699d53ec7b4fc9137b19/good1.bmp" width="100">  | Bull | 0 | 4.000 | hit | coins |
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/172907f43a81d06ef381b285e644e955/good2.bmp" width="100">  | BOSS: GIANT SAMURAI BOT | 0 | 8.000 | hit | power-ups | 
-| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/5600d62a06f1b8548cabbba304b47c6d/good3.bmp" width="100">  | BOSS: GIANT SAMURAI BOT(2nd phase) | 0 | 10.000 | hit | power-ups |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/b77f6e682bf1c1e575306d65aaa42930/cannoner_red.bmp" width="150">  | Red cannoner hornmen | Enemy with high health that shots medium bullets | 16.500 | hit | bomb |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/a3e98b94435ef28fdf4828e3cbbb85d4/bd5.bmp" width="150">  | Green katana | Enemy with low health that shots small bullets | 2.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/837f1bc1681b699d53ec7b4fc9137b19/good1.bmp" width="150">  | Bull | Enemy with medium health that shots small bullets | 4.000 | hit | coins |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/172907f43a81d06ef381b285e644e955/good2.bmp" width="150">  | BOSS: GIANT SAMURAI BOT | Enemy with high health that shots in all directions bullets and skulls that become a burst of two bullets | 8.000 | hit | power-ups | 
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/5600d62a06f1b8548cabbba304b47c6d/good3.bmp" width="150">  | BOSS: GIANT SAMURAI BOT(2nd phase) | High health. Shots faster bullets that follow difficult differents patterns | 10.000 | hit | power-ups |
 
+### Inside Castle(FINAL STAGE)
+
+| Image | Name | Description | Score | Type | Item |
+|----|-----| ---- | ---- | ---- | ---- |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="150">  | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="150"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8fb251bd84495fa7870e591654390fc5/finalbd.PNG" width="150">  | Drill priest | Enemy with medium health that shots small bullets | 3.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/a3b41f072ecd8b20265f662199e3b404/finalgood1.bmp" width="150"> | Blue samurai archer | Enemy with medium health that shots a quickly burst of three bullets | 4.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/6a5094fd84c6c50d6efa24a78b5959ec/finalgood1.PNG" width="150"> | Guardian ninja | Very fast enemy that shots a lot of shurikens | 5.000 | hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/222765e252465e2c8dd10fee54cac249/finalbd3.PNG" width="150"> | orange ship | Enemy with low health that shots small bullets and charge against the player | 1.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/228559606a77ad8d9af4ea086cfdca91/finalgood2.PNG" width="150"> | FINAL BOSS: MECHANICAL DEMON SKULL | Enemy with hight healht. Shots bullets in all directions(small, medium and big) that follow different patterns | 10.000 | hit | bomb/power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/60aedadf353d08295bed87abad1fa76a/finalgood3.PNG" width="150"> | FINAL BOSS: MECHANICAL DEMON SKULL(2nd phase) | Enemy with high health that shots different burst of bullets and throw slowly bombs | 30.000 | hit | bomb/power-up |
 
 ### "The Secret Passage At The Bottom" Route
 
 | Image | Name | Description | Score | Type | Item |
 |----|-----| ---- | ---- | ---- | ---- |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
-| 0 | 0 | 0 | 0 | 0 | 0 |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/e31168b1e9cef2920390ee30d73f58c7/samurai_archer.PNG" width="120"> | Samurai archer | Enemy that shots medium bullets | 1.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/62f89828849244c2d8b81580d14227b0/green_ship.PNG" width="120"> | Green ship | Easy enemy that can be defeated with one shot | 100 | no hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/da5ec9e4458b496f488d4abe434a8831/red_ship.PNG" width="120">  | Red ship | Easy enemy that can be defeated with one shot | 400 | no hit | power-up |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/a3e98b94435ef28fdf4828e3cbbb85d4/bd5.bmp" width="120">  | Green katana | Enemy with low health that shots small bullets | 2.000 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/d284ae691b0871668ee0df479b053288/shooting_tower.bmp" width="120"> | Shooting lamp post | Enemy with low health that's fast and sometimes shots slow bullets | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/8159162559674377e6824303aa125b04/demon_peg_top.bmp" width="120">  | Demon | Enemy with high health that shots a small bullet | 2.500 | hit | coin |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/9438753404ef3c085aac2315f428e560/pagoda.bmp" width="120"> | Pagoda | Enemy who shots you a small bullet | 6.500 | hit | coin |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/0bb8e3d05b50fef58a8e7c656457d621/bd4.bmp" width="120"> | Blue demon | Enemy with medium health that he spits a lot of small bullets in different shapes | 5.000 | hit | bomb/coins |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/229f3ab934b5773fa15e6a0aac20661b/double_sword_ship.PNG" width="150"> | Double dagger drone | Enemy with low healt that shots a single small bullet | 200 | hit | none |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/5a8b33d8953d58e70147b505367d9ee7/bd3.bmp" width="150"> | BOSS: BUDDHIST SCULTURE | Enemy with high health that shots bullets in different patterns and throw sharp tree trunks | 20.000 | hit | bomb/power-ups |
+| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6324416884ad002502e/2535217dbea1e550f37f36630fe02250/bd1.PNG" width="150"> | BOSS: BUDDHIST SCULTURE(2nd phase) | Enemy with high health that shots small and fast bullets and spawns one eye monsters that shot one single bullet | 20.000 | hit | bomb/power-ups |
+
 
 ### Mid-Bosses
 
