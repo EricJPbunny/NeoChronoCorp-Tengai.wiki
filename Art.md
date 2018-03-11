@@ -179,6 +179,8 @@ Tengai art mood is a combination between steampunk technology, traditional japan
 ***
 
 # Sprites
+You can find all the sprites and resources on our repository, [here](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/tree/master/Sprites).
+
 # Level Art
 ## 1. Four First Random Levels
  The first three levels, that need to be completed by the player to succeed, are chosen randomly from among 4 levels in total.
