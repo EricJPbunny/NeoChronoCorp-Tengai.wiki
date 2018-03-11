@@ -182,6 +182,10 @@ Tengai art mood is a combination between steampunk technology, traditional japan
 # Level Art
 ## 1. Four First Random Levels
  The first three levels, that need to be completed by the player to succeed, are chosen randomly from among 4 levels in total.
+Additionally, the 3rd level that we face will be one of the 4 but modified to look like afternoon.
+
+<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/1c0ea85182364940ce127b23b281a885/time_change_level.png" width="350">
+
 ### 1.1 Water Level
  This level takes place above over and underwater with fish-like enemies.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/be2ec25c6c9da175236dd59bbeea5929/Level_Sea.png)
@@ -198,10 +202,10 @@ This whole level is played on the air, and is themed with flying ships and mecha
 
 ### 2.1 Castle Entry
 After completing the first 3 levels, the player faces again each and every boss that was beaten before... and their leader. 
-![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/584642ea3d39707eb586045c0842046a/Front_gate_lvl_1.png)
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png)
 ### 2.2 Temple Entry
 After fighting with some bosses the player has to get through the temple to enter the castle.
-![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/315cd1c1f782c656392ddf2954dc6042/Front_gate_lvl_2.png)
+![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2bf50d96cdb40a61439609915ce120cd/temple_entrance_castle_level.png)
 ## 3. Final Decision
 When arriving the castle the player faces the decision of which path to take: Through the front gate or through the hidden passage.
 ![](https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/8b46846d8f04d4dd0063e872e83ec0ba/select_level.png)
