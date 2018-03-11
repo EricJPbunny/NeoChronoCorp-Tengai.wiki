@@ -942,6 +942,18 @@ Marion fires blue magic laser. When she takes one power up, Pomme-Pomme will app
 
 # Controls
 
+![](https://trello-attachments.s3.amazonaws.com/5a8fd43de49ef9fa88955189/600x420/c6f24bf060e6b0877efd26a3bf171772/CONTROLS.png)
+
+* A - Shot   - The A button triggers the shoot event.
+
+* B - Bomb   - The B button triggers the Bomb/Special event.
+
+* C - Shoot2 - The C button triggers the auto-shoot event.
+
+* Start - Menu/Action - The start button triggers some special events and pauses the game.
+
+* D Pad / Joystick - The joystick is used to move the player both horizontally and vertically (without diagonal movement).
+
 # References
 * [Sengoku Japanese Page](https://web.archive.org/web/20070208160114/http://www.taito.co.jp:80/d3/cp/sengoku/part_02.html)
 
