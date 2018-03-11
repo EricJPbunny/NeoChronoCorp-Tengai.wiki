@@ -15,18 +15,23 @@ Tengai is horizontal-scrolling shoot'em up game released in Japanese arcades in 
 **_Management_**: Ricardo Castro
 * GitHub: [RicardoCV2](https://github.com/RicardoCV2)
 
+<img src="https://i1.wp.com/hypebeast.com/image/2015/08/this-is-daily-life-in-japan-seen-through-an-8-bit-lens-11.gif?q=75&w=800" width="500">
+
 **_Art/Design_**: Laia Martinez
 * GitHub: [LaiaMartinezMotis](https://github.com/LaiaMartinezMotis)
+
+<img src="https://i.pinimg.com/originals/de/82/19/de8219523adede69df395b749778d412.gif" width="500">
 
 **_Code_**: Eric Jimenez & Alex Morales 
 * GitHub: [EricJPbunny](https://github.com/EricJPbunny)
 * GitHub: [AlexMG99](https://github.com/AlexMG99)
 
-![Group Image](https://i.pinimg.com/originals/f0/f0/d9/f0f0d932d6e39c7af5aa305cbd8da735.gif)
+<img src="https://i.pinimg.com/originals/f0/f0/d9/f0f0d932d6e39c7af5aa305cbd8da735.gif" width="500">
 
 **_Q&A_**: Pol Recasens
 * GitHub: [PolRecasensSarra](https://github.com/PolRecasensSarra)
 
+<img src="https://i.redd.it/wmm9yrtz6uay.gif" width="500">
 
 ![Group Image](https://scontent-mad1-1.cdninstagram.com/vp/d6680a83600b944d8208c46715fe580e/5B1F24E6/t51.2885-15/s320x320/e35/c0.135.1080.1080/27576654_1822880194403441_3632502387689652224_n.jpg)
 ## Index
