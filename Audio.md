@@ -46,22 +46,22 @@ These two track songs sound at the beginning of the game.
 
 |   Name | Time | Event | 
 | --- | ---| --- |
-| [Gem of Hope/Jewels of Hope](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46| Title demo |
-| [Temptation/Invitation](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/02_Invitation.ogg) | 0:50| Character selection |
+| [Gem of Hope/Jewels of Hope](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/01_Gem_of_hope.ogg)| 0:46| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd6274002cee8bd800af7/a5e35244e03ce3adfd810d52851ead3f/1.PNG" /> |
+| [Temptation/Invitation](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/02_Invitation.ogg) | 0:50| <img src="" /> |
 
 These music tracks are played on each corresponding level.
 
 |   Name | Time |  Screenshot |
 | --- | ---| --- |
-| [Dance of the Sky/ Sky Dance](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | Clouds sea|
-| [Somberness/Antique Fan](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine)|
-| [A High Cedar/Tall Cedar](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56 |Forest|
-| [Silence Breaker/Torn Silence](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 |Canyon|
-| [Orchestra practice](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22 |Castle Town|
-| [Gloomy Air/Heavy atmosphere](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56 |Outer Moat|
-| [CounterAttack](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28  |Inside Castle|
-| [Approach of Dawn](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| Castle Tower|
-| [Trap](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/14_Trap.ogg) | 1:37 |Basement|
+| [Dance of the Sky/ Sky Dance](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/03_Sky_dance.ogg) | 2:30 | <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/a33f96ea3c6650697984c10a2040419e/Level_air.png" />|
+| [Somberness/Antique Fan](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/07_Antique_fan.ogg) | 1:30 | Shrine|
+| [A High Cedar/Tall Cedar](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/08_Tall_cedar.ogg)| 1:56 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/ca288a132e9d81fabf0f6d4a4b255657/Level_woods_real.png" />|
+| [Silence Breaker/Torn Silence](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/06_Torn_silence.ogg) | 2:13 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/4f56fd1da545d2ff68dfea02c29c316f/backdoor.png" />|
+| [Orchestra practice](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/09_Orchestra_practice.ogg)| 1:22 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png"/>|
+| [Gloomy Air/Heavy atmosphere](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/10_Heavy_atmosphere.ogg) | 1:56 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/2bf50d96cdb40a61439609915ce120cd/temple_entrance_castle_level.png"/>|
+| [CounterAttack](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/11_Counterattack.ogg)| 1:28  |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/bdd9854e78bed3747ec62b4b7a2966f0/3.PNG"/>|
+| [Approach of Dawn](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/12_Approach_of_Dawn.ogg) | 1:54| <img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/9377dcf7e70bec367fb4dac5d33e1457/midboss_level.png"/>|
+| [Trap](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/14_Trap.ogg) | 1:37 |<img src="https://trello-attachments.s3.amazonaws.com/5a783917c19cb6ad49a9d70f/5a8fd5cffdf9565ec2370c09/4f56fd1da545d2ff68dfea02c29c316f/backdoor.png" />|
 | [Signs of ruin](https://github.com/EricJPbunny/NeoChronoCorp-Tengai/blob/master/Audio/Music/15_Signs_of_ruin.ogg)| 1:18 |Hyakkirou|
 
 
